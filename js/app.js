@@ -49,6 +49,7 @@
   });
   let S = load() || blank('Paladin');
   const data = () => ALL[S.ver] || ALL.live;
+  const seasonName = () => S.ver === 's15' ? 'Season 15 (old)' : 'Season 16 live';
   const cdata = () => data().classes[S.cls];
 
   // ---------- flat amounts that grow with level ----------
@@ -115,7 +116,7 @@
       else if (op.t === 'n') Object.values((D.paragon || {}).nodes || {}).filter(n => n.n === op.name).forEach(n => { ok = rep(n, 'd', op) || ok; });
       else if (op.t === 'sf') { const P = ((D.classes || {})[op.cls] || {}).powers; const pw = P && P[op.id]; if (pw && pw.sf && pw.sf[op.i] != null) { const v = String(pw.sf[op.i]); const re = new RegExp('(^|[^\\d.A-Za-z_])' + op.from.replace('.', '\\.') + '(?![\\d.])'); if (re.test(v)) { pw.sf[op.i] = v.replace(re, (m, a) => a + op.to); ok = true; } } }
       if (!ok) PATCH_MISS.push(ver + ': ' + (op.name || op.id) + ' ' + op.from); });
-    if (ver === 'ptr' && window.D4PATCH && window.D4PATCH.build && D.meta) D.meta.build = window.D4PATCH.build + ' (PTR files ' + (D.meta.build || '') + ' with patch notes applied)'; }
+    if (ver === 'live' && ops.length && D.meta) D.meta.build = (D.meta.build || '') + ' + ' + ops.length + ' patch-note fixes'; }
   Object.keys(ALL).forEach(k => applyPatch(ALL[k], k));
   Object.keys(ALL).forEach(k => { patchFlat(ALL[k]); patchZeros(ALL[k]); patchCharms(ALL[k]); addTorch(ALL[k]); patchParaRes(ALL[k]); patchRunewords(ALL[k]); });
 
@@ -292,7 +293,7 @@
   function renderHeader() {
     $('#buildName').value = S.name;
     const D = data();
-    $('#classLine').textContent = `${S.cls}, ${S.ver === 'ptr' ? 'Season 16 PTR' : 'Season 15 live'} game data, build ${D.meta.build || ''}`;
+    $('#classLine').textContent = `${S.cls}, ${seasonName()} game data, build ${D.meta.build || ''}`;
     $$('.season-toggle button').forEach(b => { b.classList.toggle('on', b.dataset.ver === S.ver); b.disabled = !ALL[b.dataset.ver]; });
   }
 
@@ -1637,7 +1638,7 @@
     const q = codexQ.toLowerCase();
     const shown = list.filter(it => !q || (it.name + ' ' + strip(it.desc) + ' ' + (it.affixes || []).join(' ')).toLowerCase().includes(q)).sort((a, b) => a.name.localeCompare(b.name));
     $('#panel-codex').innerHTML = `<div class="codex-bar"><input type="search" id="codexQ" value="${esc(codexQ)}" placeholder="Search names and effects, for example Lucky Hit or Judgement" aria-label="Search the codex">${kinds.map(([k, n]) => `<button class="chip${k === codexKind ? ' on' : ''}" data-k="${k}">${n}</button>`).join('')}</div>
-      <p class="empty">${shown.length} ${kinds.find(k => k[0] === codexKind)[1].toLowerCase()} usable by ${esc(S.cls)} in ${S.ver === 'ptr' ? 'the Season 16 PTR' : 'Season 15'} data.</p>
+      <p class="empty">${shown.length} ${kinds.find(k => k[0] === codexKind)[1].toLowerCase()} usable by ${esc(S.cls)} in ${seasonName()} data.</p>
       <div class="entries">${shown.slice(0, 400).map(it => entryHtml(it, q)).join('')}</div>`;
     const qi = $('#codexQ'); qi.oninput = () => { codexQ = qi.value; const pos = qi.selectionStart; renderCodex(); const n = $('#codexQ'); n.focus(); n.setSelectionRange(pos, pos); };
     $$('#panel-codex .chip').forEach(b => b.onclick = () => { codexKind = b.dataset.k; renderCodex(); });
@@ -3288,7 +3289,7 @@
     x.strokeStyle = '#8a6a36'; x.lineWidth = 3; x.strokeRect(14, 14, W - 28, H - 28); x.strokeStyle = 'rgba(138,106,54,.4)'; x.lineWidth = 1; x.strokeRect(24, 24, W - 48, H - 48);
     const fit = (t, max) => { t = String(t || ''); while (t.length > 3 && x.measureText(t).width > max) t = t.slice(0, -2); return t; };
     x.fillStyle = '#f0d9a0'; x.font = '600 50px Georgia, serif'; x.fillText(fit(S.name || 'Untitled build', W - 120), 56, 96);
-    x.fillStyle = '#b9a98c'; x.font = '22px Georgia, serif'; x.fillText(`${S.cls}  |  ${S.ver === 'ptr' ? 'Season 16 PTR' : 'Season 15'}  |  ${data().meta ? 'build ' + data().meta.build : ''}`, 58, 132);
+    x.fillStyle = '#b9a98c'; x.font = '22px Georgia, serif'; x.fillText(`${S.cls}  |  ${seasonName()}  |  ${data().meta ? 'build ' + data().meta.build : ''}`, 58, 132);
     const head = (t, px, py) => { x.fillStyle = '#d6a23a'; x.font = '600 22px Georgia, serif'; x.fillText(t, px, py); x.fillStyle = 'rgba(214,162,58,.45)'; x.fillRect(px, py + 8, 300, 1); };
     const C = cdata(); let y = 190; head('Skills', 56, y); x.font = '20px Georgia, serif'; x.fillStyle = '#e6dccb';
     (S.hotbar || []).filter(p => C.powers[p]).slice(0, 6).forEach((p, i) => x.fillText(fit(C.powers[p].name, 300), 56, y + 44 + i * 32));
@@ -3339,10 +3340,10 @@
     else { $$('.stage > .panel').forEach(p => { p.hidden = true; }); lib.hidden = id !== 'library'; pg.hidden = id === 'library'; if (id === 'library') renderLibrary(); else renderPage(id); $('.stage').scrollTop = 0; }
     try { sessionStorage.setItem('d4bp-site', id); } catch (e) { /* ignore */ }
   }
-  // what changed between the live game files and the PTR files
+  // what changed between the Season 15 game files and the Season 16 live files
   let DIFF_CACHE = null;
   function seasonDiff() {
-    if (DIFF_CACHE) return DIFF_CACHE; const A = window.D4DATA.live, B = window.D4DATA.ptr; const rows = []; const detail = [];
+    if (DIFF_CACHE) return DIFF_CACHE; const A = window.D4DATA.s15, B = window.D4DATA.live; if (!A || !B) return (DIFF_CACHE = [{ h: 'What changed in the game files', p: 'The Season 15 files are not loaded.' }]); const rows = []; const detail = [];
     const names = (l, n) => l.length ? l.slice(0, n || 14).join(', ') + (l.length > (n || 14) ? `, and ${l.length - (n || 14)} more` : '') : 'None';
     const cmp = (label, a, b, key, same) => { const am = new Map(a.map(x => [key(x), x])), bm = new Map(b.map(x => [key(x), x])); const add = [], gone = [], chg = [];
       bm.forEach((x, k) => { const o = am.get(k); if (!o) add.push(x.name || k); else if (!same(o, x)) chg.push(x.name || k); }); am.forEach((x, k) => { if (!bm.has(k)) gone.push(x.name || k); });
@@ -3353,14 +3354,14 @@
     cmp('Legendary aspects', A.aspects || [], B.aspects || [], x => x.id, (o, n) => o.desc === n.desc);
     cmp('Unique and mythic items', A.uniques || [], B.uniques || [], x => x.id, (o, n) => o.desc === n.desc && JSON.stringify(o.affixes) === JSON.stringify(n.affixes));
     return (DIFF_CACHE = [
-      { h: 'What changed in the game files', p: `Worked out by comparing the planner's live data (${A.meta ? A.meta.build : 'Season 15'}) with its PTR data (${B.meta ? B.meta.build : 'Season 16 PTR'}). Changed means the text or the numbers behind it differ.`, table: { head: ['Area', 'New', 'Removed', 'Changed'], rows } },
-      { h: 'The names', p: 'Switch the planner to Season 16 PTR to read any of these with its new numbers.', table: { head: ['Area', 'New', 'Removed', 'Changed'], rows: detail } }]);
+      { h: 'What changed in the game files', p: `Worked out by comparing the Season 15 files (${A.meta ? A.meta.build : ''}) with the Season 16 live files (${B.meta ? B.meta.build : ''}). Changed means the text or the numbers behind it differ.`, table: { head: ['Area', 'New', 'Removed', 'Changed'], rows } },
+      { h: 'The names', p: 'Switch the planner to Season 15 to read any of these with their old numbers.', table: { head: ['Area', 'New', 'Removed', 'Changed'], rows: detail } }]);
   }
   function renderPage(id) {
     if (id === 'cube') { renderCubePlanner(); return; }
     if (id === 'bosses') { renderBosses(); return; }
     if (id === 'submit') { renderSubmit(); return; }
-    const P0 = window.D4PAGES[id]; const P = id === 's16' && window.D4DATA.ptr && window.D4DATA.live ? Object.assign({}, window.D4PAGES[id], { sections: seasonDiff().concat(window.D4PAGES[id].sections) }) : id === 'recipes' ? Object.assign({}, P0, { sections: cubeSections() }) : id === 'secrets' && data().cube ? Object.assign({}, P0, { sections: P0.sections.map(s => s.h === 'Soul Splinters' ? Object.assign({}, s, { table: { head: ['Splinter', 'Effect by tier (Lesser / normal / Greater / Abyssal)', 'When socketed, by tier'], rows: data().cube.splinters.map(x => [x.name, x.effect, x.tiers.map(t => t.sock).join(' / ')]) } }) : s) }) : P0; const link = l => `<li><a href="${esc(l[1])}" target="_blank" rel="noopener">${esc(l[0])}</a>${l[2] ? `<span>${esc(l[2])}</span>` : ''}</li>`;
+    const P0 = window.D4PAGES[id]; const P = id === 's16' && window.D4DATA.s15 && window.D4DATA.live ? Object.assign({}, window.D4PAGES[id], { sections: seasonDiff().concat(window.D4PAGES[id].sections) }) : id === 'recipes' ? Object.assign({}, P0, { sections: cubeSections() }) : id === 'secrets' && data().cube ? Object.assign({}, P0, { sections: P0.sections.map(s => s.h === 'Soul Splinters' ? Object.assign({}, s, { table: { head: ['Splinter', 'Effect by tier (Lesser / normal / Greater / Abyssal)', 'When socketed, by tier'], rows: data().cube.splinters.map(x => [x.name, x.effect, x.tiers.map(t => t.sock).join(' / ')]) } }) : s) }) : P0; const link = l => `<li><a href="${esc(l[1])}" target="_blank" rel="noopener">${esc(l[0])}</a>${l[2] ? `<span>${esc(l[2])}</span>` : ''}</li>`;
     $('#sitePage').innerHTML = `<div class="tc ref"><header class="tc-head"><div><h2>${esc(P.title)}</h2><p>${esc(P.intro || '')}</p></div></header>
       ${P.sections.map(s => `<section class="ref-sec">${s.h ? `<h3>${esc(s.h)}</h3>` : ''}${s.p ? `<p>${esc(s.p)}</p>` : ''}
         ${s.links ? `<ul class="ref-links">${s.links.map(link).join('')}</ul>` : ''}
@@ -3543,7 +3544,7 @@
   //   The resistance curve matches published Season 15 measurements (4,500 gives 73.4%, 11,000 gives 82.4%).
   const WEAKEN0 = { normal: 20, elite: 15, boss: 10 };
   // Season 16: Weakened always reduces damage by 15%, whatever the monster's rarity
-  const WEAKEN = new Proxy({}, { get: (o, k) => S.ver === 'ptr' ? 15 : WEAKEN0[k] });
+  const WEAKEN = new Proxy({}, { get: (o, k) => S.ver !== 's15' ? 15 : WEAKEN0[k] });
   const MON_LEVEL = 70;
   const RARITY_HP = { normal: 0, champion: 1, elite: 2, boss: -1 };
   function dfState() {
@@ -3867,7 +3868,7 @@
         </div>
         <div class="chips">
           ${S.cls === 'Paladin' && cdata().powers.Paladin_Defensive_Aura && skillRank('Paladin_Defensive_Aura') > 0 ? `<label class="chip${T.defi !== false ? ' on' : ''}"><input type="checkbox" data-df="defi" ${T.defi !== false ? 'checked' : ''}><span>Defiance Aura passive</span><small>+${f(R.defA * 100, 0)}% Armor and resistances</small></label>` : ''}
-          <label class="chip${T.weak ? ' on' : ''}"><input type="checkbox" data-df="weak" ${T.weak ? 'checked' : ''}><span>Enemy weakened</span><small>${S.ver === 'ptr' ? '15%' : '20, 15, 10%'}</small></label>
+          <label class="chip${T.weak ? ' on' : ''}"><input type="checkbox" data-df="weak" ${T.weak ? 'checked' : ''}><span>Enemy weakened</span><small>${S.ver !== 's15' ? '15%' : '20, 15, 10%'}</small></label>
           <label class="chip${T.block ? ' on' : ''}"><input type="checkbox" data-df="block" ${T.block ? 'checked' : ''}><span>Count block</span><small>${pct(R.block)} x ${pct(R.blockR)}</small></label>
           <label class="chip${T.dodge ? ' on' : ''}"><input type="checkbox" data-df="dodge" ${T.dodge ? 'checked' : ''}><span>Count dodge</span><small>${pct(R.dodge)}</small></label>
           ${R.mercInfo.map(m => `<label class="chip merc${m.on ? ' on' : ''}" data-tt="mercsum|${m.role}"><input type="checkbox" data-dfmerc="${m.role}" ${m.on ? 'checked' : ''}><span>${m.role === 'mercMain' ? 'Hired' : 'Reinforcement'}: ${esc(m.name)}</span><small>${m.n} power${m.n === 1 ? '' : 's'}</small></label>`).join('')}
@@ -3876,7 +3877,7 @@
           ${R.pwDef.map(x => `<label class="chip merc${x.on ? ' on' : ''}"${ttAttr(ttCard(x.name, 'ITEM POWER', esc(x.kind === 'dr' ? 'Counted as ' + f(x.v, 1) + '% Damage Reduction.' : x.kind === 'resall' ? 'Counted as ' + f(x.v, 1) + '% more resistance to every element.' : /^r[a-z]+$/.test(x.kind) ? 'Counted as ' + f(x.v, 1) + '% more ' + x.kind.slice(1) + ' resistance.' : x.kind === 'block' ? 'Counted as ' + f(x.v, 1) + '% more Block Chance, when you have a shield.' : x.kind === 'blockr' ? 'Counted as ' + f(x.v, 1) + '% more Blocked Damage Reduction.' : x.kind === 'barrier' ? 'A Barrier worth ' + f(x.v, 1) + '% of Maximum Life, counted for the share of the time it is up.' : x.kind === 'dodge' ? 'Counted as ' + f(x.v, 1) + '% more Dodge Chance.' : x.kind === 'armor' ? 'Counted as ' + f(x.v, 1) + '% more Armor.' : 'Counted as ' + f(x.v, 1) + '% more Maximum Life.') + '<br>Middle of its roll' + (x.upTo ? ', and half of that because the text says "up to"' : '') + '. Untick it when its condition will not be met.'))}><input type="checkbox" data-dfm="${esc(x.id)}" ${x.on ? 'checked' : ''}><span>${esc(x.name)}</span><small>${f(x.v, 0)}% ${x.kind === 'dr' ? 'less' : x.kind === 'armor' ? 'Armor' : 'Life'}</small></label>`).join('')}
         </div>
         ${R.mercInfo.length ? '<p class="note merc-how"><b>Mercenary switches.</b> Green boxes turn your hired mercenary or reinforcement on and off. Buffs count at full strength while on.</p>' : '<p class="note merc-how"><b>Mercenary buffs.</b> Set up a mercenary on the Mercenaries page to get on and off switches here.</p>'}
-        <p class="note">Tier ${R.tierNo}: monsters deal x${f(R.tier.dmg, 2)} damage and have x${f(R.tier.hp, 2)} life. Monsters are level ${MON_LEVEL}. Weakened enemies deal ${S.ver === 'ptr' ? '15% less, whatever their rarity (Season 16)' : '20% less if normal, 15% if elite and 10% if a boss'}. Block and dodge feed the Average column only.</p>
+        <p class="note">Tier ${R.tierNo}: monsters deal x${f(R.tier.dmg, 2)} damage and have x${f(R.tier.hp, 2)} life. Monsters are level ${MON_LEVEL}. Weakened enemies deal ${S.ver !== 's15' ? '15% less, whatever their rarity (Season 16)' : '20% less if normal, 15% if elite and 10% if a boss'}. Block and dodge feed the Average column only.</p>
       </section>
       <div class="tc-grid">
         <section class="tc-box"><h3>Your defenses</h3>
@@ -4080,7 +4081,7 @@
   // phones: the build actions sit behind one Build menu button (desktop never shows it)
   { const mb = $('#mMenu'), tb = document.querySelector('.topbar'); if (mb && tb) { mb.onclick = () => { const on = !tb.classList.contains('m-open'); tb.classList.toggle('m-open', on); mb.setAttribute('aria-expanded', on ? 'true' : 'false'); };
     $$('#topActions .btn').forEach(b => b.addEventListener('click', () => { tb.classList.remove('m-open'); mb.setAttribute('aria-expanded', 'false'); })); } }
-  $$('.season-toggle button').forEach(b => b.onclick = () => { if (!ALL[b.dataset.ver]) return; S.ver = b.dataset.ver; renderAll(); commit(); toast(S.ver === 'ptr' ? 'Showing Season 16 PTR data' : 'Showing Season 15 live data'); });
+  $$('.season-toggle button').forEach(b => b.onclick = () => { if (!ALL[b.dataset.ver]) return; S.ver = b.dataset.ver; renderAll(); commit(); toast(S.ver === 's15' ? 'Showing Season 15 data (old)' : 'Showing Season 16 live data'); });
   $('#shareBtn').onclick = () => {
     const url = location.href.split('#')[0] + '#b=' + btoa(unescape(encodeURIComponent(JSON.stringify(S))));
     (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(() => toast('Share link copied'), () => { prompt('Copy this link', url); });

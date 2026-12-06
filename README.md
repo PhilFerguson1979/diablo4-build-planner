@@ -1,7 +1,7 @@
 # D4 Build Planner
 
 A Diablo IV build planner for every class, built on the game's own data files
-(Season 15 live build 3.2.4.74043 and Season 16 PTR build 3.3.0.74145).
+(Season 16 live build 3.3.0.74415, plus the Season 15 build 3.2.4.74043 for comparison).
 
 ## Open it
 Double-click `index.html`. It runs in any modern browser with no install and no server.

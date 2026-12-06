@@ -31,3 +31,11 @@ A full search takes several minutes on two cores, because it tries every item in
 ## Data refresh (24 Nov)
 - `tools/refresh-data.sh <d4data clone> <branch> <live|ptr>` rebuilds data/*-live.js or *-ptr.js from DiabloTools/d4data with extract.js (plus paragon, gear, cube).
 - When Season 16 goes live, d4data master moves to 3.3.x: run it with `master live`, then drop the s16-patch.js ops the real data now covers.
+
+## Season 16 live (6 Dec)
+- Live data is now Season 16, build 3.3.0.74415, from d4data master. The old Season 15 files are kept as data/*-s15.js (key `s15`, the "Season 15 (old)" button); the Season 16 PTR files are gone.
+- Season 16 rules (Weakened always 15%) apply to everything except `S.ver === 's15'`. The Season 16 aura potency rule is in the game files now, so the old pot16 switch does nothing on live.
+- data/s16-patch.js keeps only the 10 patch-note numbers the files still don't show (live) and the 2 Season 15 zero fixes (s15). `__D4X.PATCH_MISS` must stay empty.
+- tools/drift-fix.js corrects for the extractor in tools/ being a slightly different version from the one that built the shipped files (it let 59 broken "All Stats" tempers in and missed 7 real ones).
+- tools/paragon.js reads glyphs 3.3 renamed (Rare_Str_Generic is Challenger) under their old ids, so saved builds keep working.
+- Library scores (data/library-scores.js) were rerun on Season 16 for all 269 variants.

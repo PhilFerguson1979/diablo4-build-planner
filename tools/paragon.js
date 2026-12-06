@@ -154,9 +154,13 @@ module.exports = function extractParagon(ROOT, H) {
   const glyphs = {};
   for (const f of ls('ParagonGlyph')) {
     const d = readJ(path.join(META, 'ParagonGlyph', f)); if (!d || !d.arAffixes) continue;
-    const id = f.replace('.gph.json', ''); const s = strings('Item_ParagonGlyph_' + id);
+    let id = f.replace('.gph.json', ''); let s = strings('Item_ParagonGlyph_' + id);
+    if (!s.Name) s = strings('ParagonGlyph_' + id);   // 3.3 moved some glyphs to new file names (Rare_Str_Generic = Challenger)
     if (!s.Name) continue;
-    const m = id.match(/_(Strength|Intelligence|Willpower|Dexterity)_(Main|Side)/);
+    let m = id.match(/_(Strength|Intelligence|Willpower|Dexterity)_(Main|Side)/);
+    const g = !m && id.match(/^Rare_(Str|Int|Will|Dex)_Generic$/);
+    if (g) { const stat = { Str: 'Strength', Int: 'Intelligence', Will: 'Willpower', Dex: 'Dexterity' }[g[1]]; m = [null, stat, 'Main'];
+      id = 'Rare_' + s.Name.replace(/^Glyph:\s*/, '').replace(/[^A-Za-z]/g, '') + '_' + stat + '_Main'; }   // keep the id saved builds use
     const affixes = [];
     let thr = null;
     for (const a of d.arAffixes) {

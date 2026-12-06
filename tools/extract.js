@@ -41,7 +41,7 @@ const DMG = ['Physical', 'Fire', 'Lightning', 'Cold', 'Poison', 'Shadow', 'Holy'
 let POWER_CASE = null;
 const powerFile = name => { if (!POWER_CASE) { POWER_CASE = {}; try { for (const f of fs.readdirSync(path.join(META, 'Power'))) POWER_CASE[f.toLowerCase()] = f.replace(/\.pow\.json$/, ''); } catch (e) { /* none */ } } return POWER_CASE[(name + '.pow.json').toLowerCase()] || name; };
 // work-in-progress entries Blizzard ships in the files but not in the game: (DNS), (DO NOT SHIP), [PH] placeholders
-const UNSHIPPED = /^\s*(\(DNS\)|\(DO NOT SHIP\)|\(PH\)|\[PH\]|PH\s*-|New Item\b)|\[PH\]|DO NOT USE/i;
+const UNSHIPPED = /^\s*(\(DNS\)|\(DEBUG\)|\(DO NOT SHIP\)|\(PH\)|\[PH\]|PH\s*-|New Item\b)|\[PH\]|DO NOT USE/i;
 function extractPower(name) {
   name = powerFile(name);
   const d = readJ(path.join(META, 'Power', name + '.pow.json')); if (!d) return null;
