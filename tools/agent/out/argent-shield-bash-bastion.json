@@ -27,51 +27,51 @@
  ],
  "dmg": {
   "start": 0,
-  "main": 285968084269,
+  "main": 534719317651,
   "procs": [],
-  "total": 285968084269,
-  "pack": 285968084269,
-  "boss": 208339030861,
+  "total": 534719317651,
+  "pack": 534719317651,
+  "boss": 389564117643,
   "bestSkill": "Shield Bash"
  },
  "def": {
-  "start": 151356,
-  "ehp": 1161677,
-  "life": 21039,
-  "armor": 46467,
-  "armorDR": 81.1,
+  "start": 151801,
+  "ehp": 1009054,
+  "life": 18789,
+  "armor": 43739,
+  "armorDR": 80.6,
   "block": 30,
   "dodge": 0,
   "elems": [
    {
     "el": "Physical",
-    "dr": 94.6,
-    "ehp": 393028
+    "dr": 94.5,
+    "ehp": 342003
    },
    {
     "el": "Fire",
     "dr": 99.1,
-    "ehp": 2442759
+    "ehp": 2120805
    },
    {
     "el": "Lightning",
-    "dr": 94.6,
-    "ehp": 393028
+    "dr": 94.5,
+    "ehp": 342003
    },
    {
     "el": "Cold",
-    "dr": 94.6,
-    "ehp": 393028
+    "dr": 94.5,
+    "ehp": 342003
    },
    {
     "el": "Poison",
-    "dr": 94.6,
-    "ehp": 393028
+    "dr": 94.5,
+    "ehp": 342003
    },
    {
     "el": "Shadow",
     "dr": 99.1,
-    "ehp": 2442759
+    "ehp": 2120805
    }
   ],
   "overCap": [],
@@ -82,7 +82,7 @@
    },
    {
     "affix": "Maximum Life",
-    "gain": 15.7
+    "gain": 17.6
    },
    {
     "affix": "All Resistance",
@@ -90,7 +90,7 @@
    },
    {
     "affix": "Armor",
-    "gain": -18.5
+    "gain": -18.1
    }
   ]
  },
@@ -170,89 +170,99 @@
   {
    "tier": 60,
    "eliteTTK": 0,
+   "crushing": false,
    "eliteKillsYouIn": 0,
-   "biggestHit": 1563,
-   "life": 21039,
+   "biggestHit": 1966,
+   "life": 18789,
    "ok": false
   },
   {
    "tier": 70,
    "eliteTTK": 0,
+   "crushing": false,
    "eliteKillsYouIn": 0,
-   "biggestHit": 2484,
-   "life": 21039,
+   "biggestHit": 3052,
+   "life": 18789,
    "ok": false
   },
   {
    "tier": 80,
    "eliteTTK": 0,
-   "eliteKillsYouIn": 78.8,
-   "biggestHit": 3948,
-   "life": 21039,
+   "crushing": false,
+   "eliteKillsYouIn": 19.8,
+   "biggestHit": 4740,
+   "life": 18789,
    "ok": true
   },
   {
    "tier": 90,
    "eliteTTK": 0.1,
-   "eliteKillsYouIn": 12.8,
-   "biggestHit": 6274,
-   "life": 21039,
+   "crushing": false,
+   "eliteKillsYouIn": 7.8,
+   "biggestHit": 7362,
+   "life": 18789,
    "ok": true
   },
   {
    "tier": 100,
-   "eliteTTK": 0.5,
-   "eliteKillsYouIn": 5.7,
-   "biggestHit": 9971,
-   "life": 21039,
+   "eliteTTK": 0.2,
+   "crushing": false,
+   "eliteKillsYouIn": 4.1,
+   "biggestHit": 11432,
+   "life": 18789,
    "ok": true
   },
   {
    "tier": 110,
-   "eliteTTK": 2.3,
-   "eliteKillsYouIn": 3.1,
-   "biggestHit": 15847,
-   "life": 21039,
+   "eliteTTK": 1,
+   "crushing": false,
+   "eliteKillsYouIn": 2.3,
+   "biggestHit": 17754,
+   "life": 18789,
    "ok": true
   },
   {
    "tier": 120,
-   "eliteTTK": 37.7,
-   "eliteKillsYouIn": 2.3,
-   "biggestHit": 20031,
-   "life": 21039,
+   "eliteTTK": 18,
+   "crushing": false,
+   "eliteKillsYouIn": 1.8,
+   "biggestHit": 22178,
+   "life": 18789,
    "ok": false
   },
   {
    "tier": 130,
-   "eliteTTK": 605,
-   "eliteKillsYouIn": 1.8,
-   "biggestHit": 25319,
-   "life": 21039,
+   "eliteTTK": 311.5,
+   "crushing": false,
+   "eliteKillsYouIn": 1.4,
+   "biggestHit": 27705,
+   "life": 18789,
    "ok": false
   },
   {
    "tier": 140,
-   "eliteTTK": 9716.2,
-   "eliteKillsYouIn": 1.4,
-   "biggestHit": 32004,
-   "life": 21039,
+   "eliteTTK": 5394.6,
+   "crushing": false,
+   "eliteKillsYouIn": 1.1,
+   "biggestHit": 34610,
+   "life": 18789,
    "ok": false
   },
   {
    "tier": 150,
-   "eliteTTK": 156039.3,
-   "eliteKillsYouIn": 1.1,
-   "biggestHit": 40454,
-   "life": 21039,
+   "eliteTTK": 93427.9,
+   "crushing": false,
+   "eliteKillsYouIn": 0.9,
+   "biggestHit": 43234,
+   "life": 18789,
    "ok": false
   }
  ],
  "pitHold": 110,
  "pitHoldStart": 0,
  "startScore": {
-  "pack": 4056517,
-  "boss": 4056517
+  "pack": 4138806,
+  "boss": 4138806
  },
  "rot": [
   {
@@ -320,19 +330,19 @@
   {
    "slot": "helm",
    "slotName": "Helm",
-   "item": "Crown of Lucion",
-   "kind": "unique",
+   "item": "Exploiter's",
+   "kind": "aspect",
    "mythic": false,
    "fixed": [],
    "affixes": [
-    "+121 Strength (guaranteed)",
     "+2,800 Shadow Resistance",
     "+1,450 Maximum Life",
+    "+121 Strength",
     "+100 All Stats"
    ],
-   "enchant": "7% Resource Cost Reduction",
+   "enchant": "",
    "tempers": [
-    "+1,500 Maximum Life"
+    "+2,000 Armor"
    ],
    "gems": []
   },
@@ -364,8 +374,8 @@
    "fixed": [],
    "affixes": [
     "x50% Critical Strike Damage Multiplier",
-    "+8.5% Critical Strike Chance",
     "x24% Physical Damage Multiplier",
+    "+8.5% Critical Strike Chance",
     "x28% Vulnerable Damage Multiplier"
    ],
    "enchant": "",
@@ -384,8 +394,8 @@
    "affixes": [
     "+2,500 Armor",
     "+1,450 Maximum Life",
-    "+2,800 Fire Resistance",
-    "+121 Strength"
+    "+121 Strength",
+    "+2,800 Fire Resistance"
    ],
    "enchant": "",
    "tempers": [
@@ -405,7 +415,7 @@
   {
    "slot": "boots",
    "slotName": "Boots",
-   "item": "Exploiter's",
+   "item": "Aspect of Retribution",
    "kind": "aspect",
    "mythic": false,
    "fixed": [],
@@ -431,8 +441,8 @@
    "affixes": [
     "+180 Strength (guaranteed)",
     "x50% Critical Strike Damage Multiplier",
-    "+8.5% Critical Strike Chance",
-    "x24% Physical Damage Multiplier"
+    "x24% Physical Damage Multiplier",
+    "+8.5% Critical Strike Chance"
    ],
    "enchant": "+10% Attack Speed",
    "tempers": [
@@ -470,7 +480,7 @@
     "+2 to Core Skills (guaranteed)",
     "x25% Critical Strike Damage Multiplier",
     "+5% Critical Strike Chance",
-    "x14% Vulnerable Damage Multiplier"
+    "x10% All Damage Multiplier"
    ],
    "enchant": "+121 Strength",
    "tempers": [
@@ -486,10 +496,10 @@
    "mythic": false,
    "fixed": [],
    "affixes": [
-    "x25% Critical Strike Damage Multiplier",
     "+2,200 Maximum Life",
+    "x25% Critical Strike Damage Multiplier",
     "+180 Strength",
-    "x10% All Damage Multiplier"
+    "+157 Weapon Damage"
    ],
    "enchant": "",
    "tempers": [
@@ -517,7 +527,7 @@
     "+3 to Shield Bash (guaranteed)",
     "+8.5% Critical Strike Chance",
     "15% Damage Reduction",
-    "+2,500 Armor"
+    "+157 Weapon Damage"
    ],
    "enchant": "+180 Strength",
    "tempers": [
@@ -564,8 +574,8 @@
  "charms": [
   {
    "kind": "set",
-   "name": "Cathan's Dauntless Faith",
-   "piece": "Talisman_Charm_Set_Pala_02_01",
+   "name": "Cathan's Iron Conviction",
+   "piece": "Talisman_Charm_Set_Pala_05_01",
    "aff": [
     "+3 to Juggernaut Skills",
     "15%[x] Vulnerable Damage"
@@ -573,8 +583,8 @@
   },
   {
    "kind": "set",
-   "name": "Cathan's Iron Conviction",
-   "piece": "Talisman_Charm_Set_Pala_05_01",
+   "name": "Cathan's Dauntless Faith",
+   "piece": "Talisman_Charm_Set_Pala_02_01",
    "aff": [
     "15%[x] Critical Strike Damage",
     "+3 to Juggernaut Skills"
@@ -646,11 +656,11 @@
   "gear searched again with the new boards",
   "hired Raheir -> Varyana",
   "reinforcement Aldkin -> Aldkin (Mercenary_CursedChild_Wither)",
-  "charms: The Grandfather",
-  "talisman: Seal of the Diamond Mind (unique swap), Cathan's Dauntless Faith 2-piece (+Torch), Cathan's Iron Conviction 5-piece (3 Horadric), Hellfire Torch, The Grandfather, Locran's Talisman, The Furnace (189 layouts tried, 3 Horadric jewelry points)",
+  "charms: Cathan's Iron Conviction 5-piece",
+  "talisman: Seal of the Diamond Mind (unique swap), Cathan's Iron Conviction 5-piece (2 Horadric) (+Torch), Cathan's Dauntless Faith 2-piece (1 Horadric), Hellfire Torch, The Grandfather, Locran's Talisman, The Furnace (189 layouts tried, 3 Horadric jewelry points)",
   "glyphs, mercenaries and charms searched"
  ],
- "secs": 1111,
+ "secs": 1713,
  "st": {
   "v": 1,
   "cls": "Paladin",
@@ -699,10 +709,10 @@
       "id": "X2_CritDamage_Greater"
      },
      {
-      "id": "S04_CritChance"
+      "id": "X2_DamageType_Physical_Greater"
      },
      {
-      "id": "X2_DamageType_Physical_Greater"
+      "id": "S04_CritChance"
      }
     ],
     "tempers": [
@@ -755,16 +765,16 @@
     },
     "affixes": [
      {
-      "id": "S04_CritDamage"
+      "id": "X2_Life_Greater"
      },
      {
-      "id": "X2_Life_Greater"
+      "id": "S04_CritDamage"
      },
      {
       "id": "X2_CoreStat_Strength_Greater"
      },
      {
-      "id": "S04_Damage_All"
+      "id": "X2_Fast_Weapon_Damage_1HAxe"
      }
     ],
     "tempers": [
@@ -790,19 +800,18 @@
    },
    "helm": {
     "item": {
-     "t": "u",
-     "id": "S05_BSK_Helm_Unique_Generic_001"
+     "t": "aspect",
+     "id": "Legendary_Generic_111"
     },
     "affixes": [
-     {
-      "id": "S04_CoreStat_Strength",
-      "g": 1
-     },
      {
       "id": "S04_Resistance_Single_Shadow"
      },
      {
       "id": "S04_Life"
+     },
+     {
+      "id": "S04_CoreStat_Strength"
      },
      {
       "id": "S04_CoreStats_All"
@@ -811,7 +820,7 @@
     "tempers": [
      {
       "rid": "Tempering_Generic_Defensive_Simple_Tier3",
-      "oid": "Tempered_Generic_LifeMax_Tier3"
+      "oid": "Tempered_Generic_Armor_Tier3"
      }
     ],
     "gems": [],
@@ -862,10 +871,10 @@
       "id": "X2_CritDamage_Greater"
      },
      {
-      "id": "S04_CritChance"
+      "id": "X2_DamageType_Physical_Greater"
      },
      {
-      "id": "X2_DamageType_Physical_Greater"
+      "id": "S04_CritChance"
      },
      {
       "id": "X2_Damage_to_Vulnerable_Greater"
@@ -900,7 +909,7 @@
       "id": "S04_CritChanceJewelry"
      },
      {
-      "id": "S04_Damage_to_Vulnerable"
+      "id": "S04_Damage_All"
      }
     ],
     "tempers": [
@@ -928,10 +937,10 @@
       "id": "S04_Life"
      },
      {
-      "id": "S04_Resistance_Single_Fire"
+      "id": "S04_CoreStat_Strength"
      },
      {
-      "id": "S04_CoreStat_Strength"
+      "id": "S04_Resistance_Single_Fire"
      }
     ],
     "tempers": [
@@ -958,7 +967,7 @@
    "boots": {
     "item": {
      "t": "aspect",
-     "id": "Legendary_Generic_111"
+     "id": "legendary_generic_038_x2"
     },
     "affixes": [
      {
@@ -1003,7 +1012,7 @@
       "id": "S04_DamageReduction"
      },
      {
-      "id": "X2_Armor_Greater"
+      "id": "X2_Fast_Weapon_Damage_1HTotem"
      }
     ],
     "tempers": [
@@ -1023,15 +1032,16 @@
    "seal": "Talisman_Seal_MythicUnique_03",
    "count": {},
    "horadric": {
-    "Talisman_Pala_05": 3
+    "Talisman_Pala_05": 2,
+    "Talisman_Pala_02": 1
    },
-   "torch": "Talisman_Pala_02",
+   "torch": "Talisman_Pala_05",
    "uniques": [],
    "sockets": [
     {
      "t": "set",
-     "id": "Talisman_Pala_02",
-     "piece": "Talisman_Charm_Set_Pala_02_01",
+     "id": "Talisman_Pala_05",
+     "piece": "Talisman_Charm_Set_Pala_05_01",
      "aff": [
       "Talisman_Charm_SkillRankBonus_Paladin_Category_Juggernaut",
       "Talisman_Charm_Virtue_Wrath"
@@ -1039,8 +1049,8 @@
     },
     {
      "t": "set",
-     "id": "Talisman_Pala_05",
-     "piece": "Talisman_Charm_Set_Pala_05_01",
+     "id": "Talisman_Pala_02",
+     "piece": "Talisman_Charm_Set_Pala_02_01",
      "aff": [
       "Talisman_Charm_Virtue_Bravery",
       "Talisman_Charm_SkillRankBonus_Paladin_Category_Juggernaut"
@@ -1503,6 +1513,7 @@
     "crit": true,
     "vuln": true
    },
+   "wdAuto": 1,
    "tg": 3
   },
   "df": {

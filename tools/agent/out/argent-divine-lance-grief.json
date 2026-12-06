@@ -26,64 +26,64 @@
   "Defiance Aura"
  ],
  "dmg": {
-  "start": 192237323,
-  "main": 876233627934,
+  "start": 202900338,
+  "main": 688419905359,
   "procs": [
    {
     "n": "Grief (rides on the main line, included in it)",
-    "dps": 250352465124
+    "dps": 196691401531
    }
   ],
-  "total": 876233627934,
-  "pack": 876233627934,
-  "boss": 627879329338,
+  "total": 688419905359,
+  "pack": 688419905359,
+  "boss": 493098783421,
   "bestSkill": "Divine Lance"
  },
  "def": {
-  "start": 151356,
-  "ehp": 689267,
-  "life": 21197,
-  "armor": 55873,
-  "armorDR": 82.5,
+  "start": 151801,
+  "ehp": 1634394,
+  "life": 32862,
+  "armor": 27393,
+  "armorDR": 75.9,
   "block": 28,
   "dodge": 0,
   "elems": [
    {
     "el": "Physical",
-    "dr": 90.5,
-    "ehp": 222306
+    "dr": 93.8,
+    "ehp": 527134
    },
    {
     "el": "Fire",
-    "dr": 98.6,
-    "ehp": 1467535
+    "dr": 99.1,
+    "ehp": 3479827
    },
    {
     "el": "Lightning",
-    "dr": 90.5,
-    "ehp": 222306
+    "dr": 93.8,
+    "ehp": 527134
    },
    {
     "el": "Cold",
-    "dr": 90.5,
-    "ehp": 222306
+    "dr": 93.8,
+    "ehp": 527134
    },
    {
     "el": "Poison",
-    "dr": 90.5,
-    "ehp": 222306
+    "dr": 93.8,
+    "ehp": 527134
    },
    {
     "el": "Shadow",
-    "dr": 98.6,
-    "ehp": 1467535
+    "dr": 99.1,
+    "ehp": 3479827
    }
   ],
   "overCap": [],
   "whatIf": [
    {
     "affix": "Maximum Life",
-    "gain": 18.7
+    "gain": 18.6
    },
    {
     "affix": "Damage Reduction",
@@ -95,7 +95,7 @@
    },
    {
     "affix": "Armor",
-    "gain": -10.3
+    "gain": -10.6
    }
   ]
  },
@@ -176,98 +176,98 @@
    "tier": 60,
    "eliteTTK": 0,
    "crushing": false,
-   "eliteKillsYouIn": 13.7,
-   "biggestHit": 2784,
-   "life": 21197,
+   "eliteKillsYouIn": 26.5,
+   "biggestHit": 2230,
+   "life": 32862,
    "ok": true
   },
   {
    "tier": 70,
    "eliteTTK": 0,
    "crushing": false,
-   "eliteKillsYouIn": 8.6,
-   "biggestHit": 4425,
-   "life": 21197,
+   "eliteKillsYouIn": 17.1,
+   "biggestHit": 3464,
+   "life": 32862,
    "ok": true
   },
   {
    "tier": 80,
    "eliteTTK": 0,
    "crushing": false,
-   "eliteKillsYouIn": 5.5,
-   "biggestHit": 7032,
-   "life": 21197,
+   "eliteKillsYouIn": 11,
+   "biggestHit": 5379,
+   "life": 32862,
    "ok": true
   },
   {
    "tier": 90,
    "eliteTTK": 0,
    "crushing": false,
-   "eliteKillsYouIn": 3.5,
-   "biggestHit": 11176,
-   "life": 21197,
+   "eliteKillsYouIn": 7.1,
+   "biggestHit": 8353,
+   "life": 32862,
    "ok": true
   },
   {
    "tier": 100,
    "eliteTTK": 0.2,
    "crushing": false,
-   "eliteKillsYouIn": 2.2,
-   "biggestHit": 17761,
-   "life": 21197,
+   "eliteKillsYouIn": 4.6,
+   "biggestHit": 12973,
+   "life": 32862,
    "ok": true
   },
   {
    "tier": 110,
    "eliteTTK": 0.8,
    "crushing": false,
-   "eliteKillsYouIn": 1.4,
-   "biggestHit": 28226,
-   "life": 21197,
+   "eliteKillsYouIn": 3,
+   "biggestHit": 20146,
+   "life": 32862,
    "ok": true
   },
   {
    "tier": 120,
-   "eliteTTK": 12.3,
+   "eliteTTK": 14,
    "crushing": false,
-   "eliteKillsYouIn": 1.1,
-   "biggestHit": 35679,
-   "life": 21197,
+   "eliteKillsYouIn": 2.4,
+   "biggestHit": 25166,
+   "life": 32862,
    "ok": false
   },
   {
    "tier": 130,
-   "eliteTTK": 197.4,
+   "eliteTTK": 241.9,
    "crushing": false,
-   "eliteKillsYouIn": 0.9,
-   "biggestHit": 45099,
-   "life": 21197,
+   "eliteKillsYouIn": 1.9,
+   "biggestHit": 31438,
+   "life": 32862,
    "ok": false
   },
   {
    "tier": 140,
-   "eliteTTK": 3171,
+   "eliteTTK": 4190.2,
    "crushing": false,
-   "eliteKillsYouIn": 0.7,
-   "biggestHit": 57007,
-   "life": 21197,
+   "eliteKillsYouIn": 1.6,
+   "biggestHit": 39273,
+   "life": 32862,
    "ok": false
   },
   {
    "tier": 150,
-   "eliteTTK": 50925.1,
+   "eliteTTK": 72568.7,
    "crushing": false,
-   "eliteKillsYouIn": 0.6,
-   "biggestHit": 72058,
-   "life": 21197,
+   "eliteKillsYouIn": 1.3,
+   "biggestHit": 49059,
+   "life": 32862,
    "ok": false
   }
  ],
  "pitHold": 110,
- "pitHoldStart": 70,
+ "pitHoldStart": 60,
  "startScore": {
-  "pack": 192237323,
-  "boss": 192237323
+  "pack": 202900338,
+  "boss": 202900338
  },
  "rot": [
   {
@@ -335,19 +335,19 @@
   {
    "slot": "helm",
    "slotName": "Helm",
-   "item": "Crown of Lucion",
-   "kind": "unique",
+   "item": "Aspect of Disobedience",
+   "kind": "aspect",
    "mythic": false,
    "fixed": [],
    "affixes": [
-    "+121 Strength (guaranteed)",
-    "+2,800 Shadow Resistance",
     "+1,450 Maximum Life",
+    "+2,800 Shadow Resistance",
+    "+121 Strength",
     "+100 All Stats"
    ],
-   "enchant": "7% Resource Cost Reduction",
+   "enchant": "",
    "tempers": [
-    "+2,000 Armor"
+    "+1,500 Maximum Life"
    ],
    "gems": []
   },
@@ -392,7 +392,7 @@
   {
    "slot": "pants",
    "slotName": "Pants",
-   "item": "Juggernaut's",
+   "item": "Aspect of the Protector",
    "kind": "aspect",
    "mythic": false,
    "fixed": [],
@@ -458,17 +458,17 @@
   {
    "slot": "ring1",
    "slotName": "Ring",
-   "item": "Aspect of Inner Calm",
-   "kind": "aspect",
+   "item": "Wreath of Auric Laurel",
+   "kind": "unique",
    "mythic": false,
    "fixed": [],
    "affixes": [
+    "+121 Strength (guaranteed)",
     "x25% Critical Strike Damage Multiplier",
     "+5% Critical Strike Chance",
-    "+1,450 Maximum Life",
     "x10% All Damage Multiplier"
    ],
-   "enchant": "",
+   "enchant": "+10% Attack Speed",
    "tempers": [
     "+50% Critical Strike Damage"
    ],
@@ -482,12 +482,12 @@
    "mythic": false,
    "fixed": [],
    "affixes": [
-    "+121 Strength (guaranteed)",
+    "+2 to Core Skills (guaranteed)",
     "x25% Critical Strike Damage Multiplier",
     "+5% Critical Strike Chance",
     "x14% Vulnerable Damage Multiplier"
    ],
-   "enchant": "+2 to Core Skills",
+   "enchant": "+121 Strength",
    "tempers": [
     "+50% Critical Strike Damage"
    ],
@@ -510,7 +510,16 @@
    "tempers": [
     "+5% Critical Strike Chance"
    ],
-   "gems": []
+   "gems": [
+    {
+     "type": "Ruby",
+     "grade": 9
+    },
+    {
+     "type": "Ruby",
+     "grade": 9
+    }
+   ]
   },
   {
    "slot": "offhand",
@@ -522,8 +531,8 @@
    "affixes": [
     "+180 Strength (guaranteed)",
     "+8.5% Critical Strike Chance",
-    "15% Damage Reduction",
-    "+2,500 Armor"
+    "+2,500 Armor",
+    "15% Damage Reduction"
    ],
    "enchant": "",
    "tempers": [
@@ -540,7 +549,7 @@
   },
   {
    "board": "Relentless",
-   "glyph": "Spirit",
+   "glyph": "Arbiter",
    "level": 75
   },
   {
@@ -566,15 +575,15 @@
   "Shield Bearer",
   "Beacon"
  ],
- "paraFrom": "Blessed Hammer, Hammerdin (Endgame)",
+ "paraFrom": "Brandish Disciple (Agent search)",
  "charms": [
   {
    "kind": "set",
    "name": "Light's Epiphany",
    "piece": "Talisman_Charm_Set_Pala_04_01",
    "aff": [
-    "+3 to Disciple Skills",
-    "15%[x] Vulnerable Damage"
+    "15%[x] Vulnerable Damage",
+    "+3 to Disciple Skills"
    ]
   },
   {
@@ -627,14 +636,16 @@
    "Arbiter form",
    "Cooldowns",
    "Aura cast / Aura Potency",
-   "Evade and Dodge"
+   "Evade and Dodge",
+   "Damage over time",
+   "Retribution"
   ],
-  "leftOut": 12
+  "leftOut": 9
  },
  "skills": [
   "Defiance Aura r5 [Rite of Might, Maximum Life, Bonus Healing]",
   "Aegis r18 [Stay Resolute, Duration, Cooldown Reduction]",
-  "Divine Lance r30 [Divine Javelin, Cast Speed, Stacking Damage]",
+  "Divine Lance r32 [Divine Javelin, Cast Speed, Stacking Damage]",
   "Fanaticism Aura r18 [Rite of Humility, Extra Passive Stack, Potency]",
   "Arbiter of Justice r17 [Seraph's Wings, Wing Strike Recast, Movement Speed]",
   "Condemn r13 [Gather the Guilty, Cooldown Reduction, Movement Speed]"
@@ -650,19 +661,17 @@
  "log": [
   "started from Arbiter Wing Strikes",
   "main skill upgrades: Divine Javelin, Cast Speed, Stacking Damage",
-  "starting point holds Pit 70",
-  "engine: Movement, Lucky Hit, Resolve (Juggernaut), Block, Crowd control, Critical Strikes, Attack speed, Vulnerable, Arbiter form, Cooldowns, Aura cast / Aura Potency, Evade and Dodge; 12 payoffs left out for lack of a trigger",
+  "starting point holds Pit 60",
+  "engine: Movement, Lucky Hit, Resolve (Juggernaut), Block, Crowd control, Critical Strikes, Attack speed, Vulnerable, Arbiter form, Cooldowns, Aura cast / Aura Potency, Evade and Dodge, Damage over time, Retribution; 9 payoffs left out for lack of a trigger",
   "gear searched (2 passes)",
-  "paragon boards from Blessed Hammer, Hammerdin (Endgame)",
+  "paragon boards from Brandish Disciple (Agent search)",
   "gear searched again with the new boards",
-  "Paragon_Paladin_00: Canny -> Control",
-  "Paragon_Paladin_02: Arbiter -> Imbiber",
-  "Paragon_Paladin_09: Honed -> Canny",
   "reinforcement Aldkin -> Aldkin (Mercenary_CursedChild_Wither)",
   "charms: Light's Epiphany 5-piece",
+  "talisman: Seal of the Diamond Mind (unique swap), Light's Epiphany 5-piece (+Torch), Hellfire Torch, The Grandfather, Locran's Talisman (127 layouts tried)",
   "glyphs, mercenaries and charms searched"
  ],
- "secs": 6,
+ "secs": 2472,
  "st": {
   "v": 1,
   "cls": "Paladin",
@@ -731,18 +740,19 @@
    },
    "ring1": {
     "item": {
-     "t": "aspect",
-     "id": "legendary_generic_014"
+     "t": "u",
+     "id": "Ring_Unique_Paladin_003"
     },
     "affixes": [
+     {
+      "id": "S04_CoreStat_Strength",
+      "g": 1
+     },
      {
       "id": "S04_CritDamage"
      },
      {
       "id": "S04_CritChanceJewelry"
-     },
-     {
-      "id": "S04_Life"
      },
      {
       "id": "S04_Damage_All"
@@ -785,7 +795,16 @@
       "oid": "Tempered_Generic_CritChance_Tier3"
      }
     ],
-    "gems": [],
+    "gems": [
+     {
+      "type": "Ruby",
+      "grade": 9
+     },
+     {
+      "type": "Ruby",
+      "grade": 9
+     }
+    ],
     "uga": [],
     "q": 0,
     "cap": 0,
@@ -793,19 +812,18 @@
    },
    "helm": {
     "item": {
-     "t": "u",
-     "id": "S05_BSK_Helm_Unique_Generic_001"
+     "t": "aspect",
+     "id": "legendary_generic_036"
     },
     "affixes": [
      {
-      "id": "S04_CoreStat_Strength",
-      "g": 1
+      "id": "S04_Life"
      },
      {
       "id": "S04_Resistance_Single_Shadow"
      },
      {
-      "id": "S04_Life"
+      "id": "S04_CoreStat_Strength"
      },
      {
       "id": "S04_CoreStats_All"
@@ -814,7 +832,7 @@
     "tempers": [
      {
       "rid": "Tempering_Generic_Defensive_Simple_Tier3",
-      "oid": "Tempered_Generic_Armor_Tier3"
+      "oid": "Tempered_Generic_LifeMax_Tier3"
      }
     ],
     "gems": [],
@@ -893,7 +911,7 @@
     },
     "affixes": [
      {
-      "id": "S04_CoreStat_Strength",
+      "id": "S04_SkillRankBonus_Generic_Category_Core",
       "g": 1
      },
      {
@@ -921,7 +939,7 @@
    "pants": {
     "item": {
      "t": "aspect",
-     "id": "legendary_generic_117"
+     "id": "legendary_generic_011"
     },
     "affixes": [
      {
@@ -1003,10 +1021,10 @@
       "id": "S04_CritChance"
      },
      {
-      "id": "S04_DamageReduction"
+      "id": "X2_Armor_Greater"
      },
      {
-      "id": "X2_Armor_Greater"
+      "id": "S04_DamageReduction"
      }
     ],
     "tempers": [
@@ -1034,8 +1052,8 @@
      "id": "Talisman_Pala_04",
      "piece": "Talisman_Charm_Set_Pala_04_01",
      "aff": [
-      "Talisman_Charm_SkillRankBonus_Paladin_Category_Disciple",
-      "Talisman_Charm_Virtue_Wrath"
+      "Talisman_Charm_Virtue_Wrath",
+      "Talisman_Charm_SkillRankBonus_Paladin_Category_Disciple"
      ]
     },
     {
@@ -1487,7 +1505,7 @@
    },
    "glyphs": {
     "Paragon_Paladin_00": "Rare_020_Intelligence_Side",
-    "Paragon_Paladin_06": "Rare_050_Willpower_Side",
+    "Paragon_Paladin_06": "Rare_106_Willpower_Side",
     "Paragon_Paladin_01": "Rare_110_Strength_Main",
     "Paragon_Paladin_02": "Rare_011_Willpower_Side",
     "Paragon_Paladin_09": "Rare_063_Intelligence_Side"
@@ -1573,9 +1591,12 @@
    "vuln": 50,
    "cond": {},
    "off": {},
-   "st": "[state]",
-   "tg": 3,
-   "wdAuto": 1
+   "st": {
+    "crit": true,
+    "vuln": true
+   },
+   "wdAuto": 1,
+   "tg": 3
   },
   "df": {
    "diff": 10,

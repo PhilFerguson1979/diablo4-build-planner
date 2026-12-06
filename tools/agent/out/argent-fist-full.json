@@ -20,52 +20,52 @@
   "Defiance Aura"
  ],
  "dmg": {
-  "start": 65623850,
-  "main": 64108690659,
+  "start": 68498856,
+  "main": 280145877522,
   "procs": [],
-  "total": 64108690659,
-  "pack": 64108690659,
-  "boss": 28023426144,
+  "total": 280145877522,
+  "pack": 280145877522,
+  "boss": 120272391988,
   "bestSkill": "Spear of the Heavens"
  },
  "def": {
-  "start": 159129,
-  "ehp": 350208,
+  "start": 161897,
+  "ehp": 601879,
   "life": 18714,
-  "armor": 36197,
-  "armorDR": 78.9,
-  "block": 30,
+  "armor": 43739,
+  "armorDR": 80.6,
+  "block": 28,
   "dodge": 0,
   "elems": [
    {
     "el": "Physical",
-    "dr": 85.6,
-    "ehp": 130342
+    "dr": 90.8,
+    "ehp": 202679
    },
    {
     "el": "Fire",
-    "dr": 97.4,
-    "ehp": 716652
+    "dr": 98.5,
+    "ehp": 1267212
    },
    {
     "el": "Lightning",
-    "dr": 85.6,
-    "ehp": 130342
+    "dr": 90.8,
+    "ehp": 202679
    },
    {
     "el": "Cold",
-    "dr": 85.6,
-    "ehp": 130342
+    "dr": 90.8,
+    "ehp": 202679
    },
    {
     "el": "Poison",
-    "dr": 85.6,
-    "ehp": 130342
+    "dr": 90.8,
+    "ehp": 202679
    },
    {
     "el": "Shadow",
-    "dr": 97.4,
-    "ehp": 716652
+    "dr": 98.5,
+    "ehp": 1267212
    }
   ],
   "overCap": [],
@@ -84,7 +84,7 @@
    },
    {
     "affix": "Armor",
-    "gain": -10.8
+    "gain": -18.1
    }
   ]
  },
@@ -92,7 +92,7 @@
   {
    "id": "as",
    "stat": "Attack Speed Bonus",
-   "v": 0,
+   "v": 3.8,
    "cap": 100,
    "at": false
   },
@@ -120,7 +120,7 @@
   {
    "id": "block",
    "stat": "Block Chance",
-   "v": 30,
+   "v": 28,
    "cap": 100,
    "at": false
   },
@@ -148,7 +148,7 @@
   {
    "id": "cdr",
    "stat": "Cooldown Reduction",
-   "v": 5,
+   "v": 10,
    "cap": 75,
    "at": false
   },
@@ -164,89 +164,99 @@
   {
    "tier": 60,
    "eliteTTK": 0,
-   "eliteKillsYouIn": 13.7,
-   "biggestHit": 4193,
+   "crushing": false,
+   "eliteKillsYouIn": 0,
+   "biggestHit": 3303,
    "life": 18714,
-   "ok": true
+   "ok": false
   },
   {
    "tier": 70,
    "eliteTTK": 0,
-   "eliteKillsYouIn": 6.8,
-   "biggestHit": 6663,
+   "crushing": false,
+   "eliteKillsYouIn": 21.1,
+   "biggestHit": 5130,
    "life": 18714,
    "ok": true
   },
   {
    "tier": 80,
-   "eliteTTK": 0.1,
-   "eliteKillsYouIn": 3.8,
-   "biggestHit": 10589,
+   "eliteTTK": 0,
+   "crushing": false,
+   "eliteKillsYouIn": 7.6,
+   "biggestHit": 7967,
    "life": 18714,
    "ok": true
   },
   {
    "tier": 90,
-   "eliteTTK": 0.5,
-   "eliteKillsYouIn": 2.2,
-   "biggestHit": 16829,
+   "eliteTTK": 0.1,
+   "crushing": false,
+   "eliteKillsYouIn": 3.8,
+   "biggestHit": 12372,
    "life": 18714,
    "ok": true
   },
   {
    "tier": 100,
-   "eliteTTK": 2.2,
-   "eliteKillsYouIn": 1.4,
-   "biggestHit": 26744,
+   "eliteTTK": 0.4,
+   "crushing": false,
+   "eliteKillsYouIn": 2.2,
+   "biggestHit": 19214,
    "life": 18714,
-   "ok": false
+   "ok": true
   },
   {
    "tier": 110,
-   "eliteTTK": 10.5,
-   "eliteKillsYouIn": 0.9,
-   "biggestHit": 42503,
+   "eliteTTK": 2,
+   "crushing": false,
+   "eliteKillsYouIn": 1.3,
+   "biggestHit": 29839,
    "life": 18714,
    "ok": false
   },
   {
    "tier": 120,
-   "eliteTTK": 168,
-   "eliteKillsYouIn": 0.7,
-   "biggestHit": 53725,
+   "eliteTTK": 34.3,
+   "crushing": false,
+   "eliteKillsYouIn": 1,
+   "biggestHit": 37275,
    "life": 18714,
    "ok": false
   },
   {
    "tier": 130,
-   "eliteTTK": 2698.7,
-   "eliteKillsYouIn": 0.5,
-   "biggestHit": 67910,
+   "eliteTTK": 594.5,
+   "crushing": false,
+   "eliteKillsYouIn": 0.8,
+   "biggestHit": 46564,
    "life": 18714,
    "ok": false
   },
   {
    "tier": 140,
-   "eliteTTK": 43340.6,
-   "eliteKillsYouIn": 0.4,
-   "biggestHit": 85840,
+   "eliteTTK": 10296.8,
+   "crushing": false,
+   "eliteKillsYouIn": 0.7,
+   "biggestHit": 58167,
    "life": 18714,
    "ok": false
   },
   {
    "tier": 150,
-   "eliteTTK": 696040.5,
-   "eliteKillsYouIn": 0.3,
-   "biggestHit": 108504,
+   "eliteTTK": 178327.5,
+   "crushing": false,
+   "eliteKillsYouIn": 0.5,
+   "biggestHit": 72663,
    "life": 18714,
    "ok": false
   }
  ],
- "pitHold": 90,
+ "pitHold": 100,
  "pitHoldStart": 60,
  "startScore": {
-  "pack": 65623850,
-  "boss": 39374310
+  "pack": 68498856,
+  "boss": 41099313
  },
  "rot": [
   {
@@ -255,7 +265,7 @@
    "tag": "Justice",
    "basic": false,
    "main": false,
-   "cd": 11.25,
+   "cd": 10.5,
    "cost": false,
    "dmg": "Holy"
   },
@@ -265,7 +275,7 @@
    "tag": "Ultimate",
    "basic": false,
    "main": false,
-   "cd": 114,
+   "cd": 108,
    "cost": false,
    "dmg": "Holy"
   },
@@ -275,7 +285,7 @@
    "tag": "Aura",
    "basic": false,
    "main": false,
-   "cd": 14.25,
+   "cd": 13.5,
    "cost": true,
    "dmg": ""
   },
@@ -285,7 +295,7 @@
    "tag": "Aura",
    "basic": true,
    "main": false,
-   "cd": 19,
+   "cd": 18,
    "cost": true,
    "dmg": ""
   },
@@ -295,7 +305,7 @@
    "tag": "Valor",
    "basic": false,
    "main": false,
-   "cd": 15.2,
+   "cd": 14.4,
    "cost": false,
    "dmg": ""
   },
@@ -320,8 +330,8 @@
    "fixed": [],
    "affixes": [
     "+121 Strength (guaranteed)",
-    "+2,800 Shadow Resistance",
     "+1,450 Maximum Life",
+    "+2,800 Shadow Resistance",
     "+100 All Stats"
    ],
    "enchant": "7% Resource Cost Reduction",
@@ -340,8 +350,8 @@
    "affixes": [
     "+121 Strength (guaranteed)",
     "+2,500 Armor",
-    "+2,800 Shadow Resistance",
-    "+1,450 Maximum Life"
+    "+1,450 Maximum Life",
+    "+2,800 Shadow Resistance"
    ],
    "enchant": "",
    "tempers": [
@@ -504,27 +514,27 @@
  "glyphs": [
   {
    "board": "Start",
-   "glyph": "Arbiter",
+   "glyph": "Control",
    "level": 75
   },
   {
    "board": "Relentless",
-   "glyph": "Imbiber",
+   "glyph": "Arbiter",
    "level": 75
   },
   {
    "board": "Castle",
-   "glyph": "Spirit",
+   "glyph": "Challenger",
    "level": 75
   },
   {
    "board": "Shield Bearer",
-   "glyph": "Retribution",
+   "glyph": "Imbiber",
    "level": 75
   },
   {
    "board": "Beacon",
-   "glyph": "Control",
+   "glyph": "Judicator",
    "level": 75
   }
  ],
@@ -535,46 +545,46 @@
   "Shield Bearer",
   "Beacon"
  ],
- "paraFrom": "Shield Charge, block engine (Agent search)",
+ "paraFrom": "Brandish Disciple (Agent search)",
  "charms": [
   {
-   "kind": "rare",
+   "kind": "set",
+   "name": "Cathan's Iron Conviction",
+   "piece": "Talisman_Charm_Set_Pala_05_01",
+   "aff": [
+    "15%[x] Vulnerable Damage",
+    "+3 to Justice Skills"
+   ]
+  },
+  {
+   "kind": "set",
+   "name": "Cathan's Iron Conviction",
+   "piece": "Talisman_Charm_Set_Pala_05_02",
+   "aff": [
+    "+3 to Justice Skills",
+    "+3 to Spear of the Heavens"
+   ]
+  },
+  {
+   "kind": "set",
+   "name": "Cathan's Iron Conviction",
+   "piece": "Talisman_Charm_Set_Pala_05_03",
    "aff": [
     "15%[x] Critical Strike Damage",
     "+3 to Justice Skills"
    ]
   },
   {
-   "kind": "rare",
-   "aff": [
-    "+3 to Justice Skills",
-    "15%[x] Vulnerable Damage"
-   ]
+   "kind": "unique",
+   "name": "Hellfire Torch"
   },
   {
    "kind": "unique",
-   "name": "The Grandfather"
+   "name": "Locran's Talisman"
   },
   {
-   "kind": "rare",
-   "aff": [
-    "+3 to Justice Skills",
-    "+3 to Spear of the Heavens"
-   ]
-  },
-  {
-   "kind": "rare",
-   "aff": [
-    "+3 to Justice Skills",
-    "+3 to Spear of the Heavens"
-   ]
-  },
-  {
-   "kind": "rare",
-   "aff": [
-    "+3 to Justice Skills",
-    "+3 to Spear of the Heavens"
-   ]
+   "kind": "unique",
+   "name": "The Furnace"
   }
  ],
  "seal": "Seal of the Diamond Mind",
@@ -601,12 +611,12 @@
   "leftOut": 12
  },
  "skills": [
-  "Defiance Aura r8 [Rite of Might, Maximum Life, Bonus Healing]",
-  "Aegis r15 [Stay Resolute, Duration, Cooldown Reduction]",
-  "Fanaticism Aura r15 [Rite of Humility, Extra Passive Stack, Potency]",
-  "Arbiter of Justice r5 [Seraph's Wings, Wing Strike Recast, Movement Speed]",
-  "Condemn r19 [Gather the Guilty, Cooldown Reduction, Movement Speed]",
-  "Spear of the Heavens r50 [Fist of the Heavens , Cooldown Reduction, Judgement Damage Bonus]"
+  "Defiance Aura r11 [Rite of Might, Rite of Prayer, Rite of Thorns, Maximum Life, Bonus Healing, Potency, Unstoppable]",
+  "Aegis r18 [Stay Resolute, Duration, Cooldown Reduction]",
+  "Fanaticism Aura r18 [Rite of Vengeance, Rite of Humility, Rite of Redemption, Additional Maximum Resource, Extra Passive Stack, Resource Generation, Potency]",
+  "Arbiter of Justice r8 [Seraph's Wings, Wing Strike Recast, Movement Speed]",
+  "Condemn r13 [Gather the Guilty, Cooldown Reduction, Movement Speed]",
+  "Spear of the Heavens r35 [Fist of the Heavens , Cooldown Reduction, Judgement Damage Bonus]"
  ],
  "bar": [
   "Condemn",
@@ -622,15 +632,17 @@
   "starting point holds Pit 60",
   "engine: Movement, Lucky Hit, Resolve (Juggernaut), Block, Crowd control, Critical Strikes, Attack speed, Vulnerable, Arbiter form, Cooldowns, Aura cast / Aura Potency, Evade and Dodge; 12 payoffs left out for lack of a trigger",
   "gear searched (2 passes)",
-  "paragon boards from Shield Charge, block engine (Agent search)",
+  "paragon boards from Brandish Disciple (Agent search)",
   "gear searched again with the new boards",
-  "Paragon_Paladin_00: Outmatch -> Arbiter",
+  "Paragon_Paladin_01: Apostle  -> Challenger",
+  "Paragon_Paladin_09: Canny -> Judicator",
   "hired Raheir -> Varyana",
   "reinforcement Aldkin -> Aldkin (Mercenary_CursedChild_Wither)",
-  "charms: The Grandfather",
+  "charms: Cathan's Iron Conviction 5-piece",
+  "talisman: Seal of the Diamond Mind (unique swap), Cathan's Iron Conviction 5-piece (+Torch), Hellfire Torch, Locran's Talisman, The Furnace (171 layouts tried)",
   "glyphs, mercenaries and charms searched"
  ],
- "secs": 1144,
+ "secs": 1827,
  "st": {
   "v": 1,
   "cls": "Paladin",
@@ -780,10 +792,10 @@
       "g": 1
      },
      {
-      "id": "S04_Resistance_Single_Shadow"
+      "id": "S04_Life"
      },
      {
-      "id": "S04_Life"
+      "id": "S04_Resistance_Single_Shadow"
      },
      {
       "id": "S04_CoreStats_All"
@@ -815,10 +827,10 @@
       "id": "X2_Armor_Greater"
      },
      {
-      "id": "S04_Resistance_Single_Shadow"
+      "id": "S04_Life"
      },
      {
-      "id": "S04_Life"
+      "id": "S04_Resistance_Single_Shadow"
      }
     ],
     "tempers": [
@@ -972,53 +984,53 @@
    "seal": "Talisman_Seal_MythicUnique_03",
    "count": {},
    "horadric": {},
-   "torch": "",
+   "torch": "Talisman_Pala_05",
    "uniques": [],
    "sockets": [
     {
-     "t": "r",
+     "t": "set",
+     "id": "Talisman_Pala_05",
+     "piece": "Talisman_Charm_Set_Pala_05_01",
+     "aff": [
+      "Talisman_Charm_Virtue_Wrath",
+      "Talisman_Charm_SkillRankBonus_Paladin_Category_Justice"
+     ]
+    },
+    {
+     "t": "set",
+     "id": "Talisman_Pala_05",
+     "piece": "Talisman_Charm_Set_Pala_05_02",
+     "aff": [
+      "Talisman_Charm_SkillRankBonus_Paladin_Category_Justice",
+      "Talisman_Charm_SkillRankBonus_Paladin_Justice_SpearOfTheHeavens"
+     ]
+    },
+    {
+     "t": "set",
+     "id": "Talisman_Pala_05",
+     "piece": "Talisman_Charm_Set_Pala_05_03",
      "aff": [
       "Talisman_Charm_Virtue_Bravery",
       "Talisman_Charm_SkillRankBonus_Paladin_Category_Justice"
      ]
     },
     {
-     "t": "r",
-     "aff": [
-      "Talisman_Charm_SkillRankBonus_Paladin_Category_Justice",
-      "Talisman_Charm_Virtue_Wrath"
-     ]
+     "t": "u",
+     "id": "S15_HELLFIRE_TORCH",
+     "aff": []
     },
     {
      "t": "u",
-     "id": "Talisman_Charm_Unique_2HSword_Unique_Generic_001",
-     "aff": [
-      "Talisman_Charm_SkillRankBonus_Paladin_Category_Justice",
-      "Talisman_Charm_SkillRankBonus_Paladin_Justice_SpearOfTheHeavens"
-     ]
+     "id": "Talisman_Charm_Unique_S05_BSK_Amulet_Unique_Generic_001",
+     "aff": []
     },
     {
-     "t": "r",
-     "aff": [
-      "Talisman_Charm_SkillRankBonus_Paladin_Category_Justice",
-      "Talisman_Charm_SkillRankBonus_Paladin_Justice_SpearOfTheHeavens"
-     ]
-    },
-    {
-     "t": "r",
-     "aff": [
-      "Talisman_Charm_SkillRankBonus_Paladin_Category_Justice",
-      "Talisman_Charm_SkillRankBonus_Paladin_Justice_SpearOfTheHeavens"
-     ]
-    },
-    {
-     "t": "r",
-     "aff": [
-      "Talisman_Charm_SkillRankBonus_Paladin_Category_Justice",
-      "Talisman_Charm_SkillRankBonus_Paladin_Justice_SpearOfTheHeavens"
-     ]
+     "t": "u",
+     "id": "Talisman_Charm_Unique_2HMace_Unique_Generic_001",
+     "aff": []
     }
-   ]
+   ],
+   "sealSwap": true
   },
   "calc": {
    "cd": {
@@ -1159,47 +1171,60 @@
    ],
    "alloc": {
     "Paragon_Paladin_00:10,13": 1,
+    "Paragon_Paladin_00:8,11": 1,
+    "Paragon_Paladin_00:8,10": 1,
+    "Paragon_Paladin_00:9,11": 1,
+    "Paragon_Paladin_00:9,4": 1,
+    "Paragon_Paladin_00:10,1": 1,
+    "Paragon_Paladin_00:11,5": 1,
+    "Paragon_Paladin_00:11,4": 1,
     "Paragon_Paladin_00:11,13": 1,
     "Paragon_Paladin_00:12,13": 1,
     "Paragon_Paladin_00:12,12": 1,
     "Paragon_Paladin_00:12,11": 1,
-    "Paragon_Paladin_00:11,11": 1,
-    "Paragon_Paladin_00:12,10": 1,
-    "Paragon_Paladin_00:12,9": 1,
-    "Paragon_Paladin_00:11,9": 1,
-    "Paragon_Paladin_00:11,8": 1,
-    "Paragon_Paladin_00:10,8": 1,
-    "Paragon_Paladin_00:10,7": 1,
-    "Paragon_Paladin_00:9,8": 1,
-    "Paragon_Paladin_00:9,9": 1,
-    "Paragon_Paladin_00:9,10": 1,
-    "Paragon_Paladin_00:8,10": 1,
-    "Paragon_Paladin_00:8,11": 1,
-    "Paragon_Paladin_00:9,11": 1,
-    "Paragon_Paladin_00:9,5": 1,
-    "Paragon_Paladin_00:9,6": 1,
-    "Paragon_Paladin_00:8,5": 1,
-    "Paragon_Paladin_00:8,4": 1,
-    "Paragon_Paladin_00:9,3": 1,
-    "Paragon_Paladin_00:9,4": 1,
-    "Paragon_Paladin_00:8,3": 1,
-    "Paragon_Paladin_00:11,6": 1,
-    "Paragon_Paladin_00:11,5": 1,
-    "Paragon_Paladin_00:12,5": 1,
-    "Paragon_Paladin_00:12,4": 1,
-    "Paragon_Paladin_00:11,4": 1,
     "Paragon_Paladin_00:11,3": 1,
-    "Paragon_Paladin_00:12,3": 1,
+    "Paragon_Paladin_00:8,6": 1,
     "Paragon_Paladin_00:11,2": 1,
     "Paragon_Paladin_00:11,1": 1,
-    "Paragon_Paladin_00:10,1": 1,
+    "Paragon_Paladin_00:8,9": 1,
+    "Paragon_Paladin_00:11,11": 1,
+    "Paragon_Paladin_00:12,10": 1,
+    "Paragon_Paladin_00:11,8": 1,
+    "Paragon_Paladin_00:9,8": 1,
+    "Paragon_Paladin_00:10,7": 1,
+    "Paragon_Paladin_00:9,5": 1,
+    "Paragon_Paladin_00:12,4": 1,
+    "Paragon_Paladin_00:12,3": 1,
+    "Paragon_Paladin_00:12,8": 1,
+    "Paragon_Paladin_00:12,7": 1,
+    "Paragon_Paladin_00:13,7": 1,
+    "Paragon_Paladin_00:14,7": 1,
+    "Paragon_Paladin_00:14,6": 1,
+    "Paragon_Paladin_00:15,6": 1,
+    "Paragon_Paladin_00:9,9": 1,
+    "Paragon_Paladin_00:9,6": 1,
+    "Paragon_Paladin_00:12,9": 1,
+    "Paragon_Paladin_00:10,8": 1,
+    "Paragon_Paladin_00:11,6": 1,
     "Paragon_Paladin_00:10,6": 1,
     "Paragon_Paladin_00:10,0": 1,
-    "Paragon_Paladin_06:19,10": 1,
-    "Paragon_Paladin_06:18,10": 1,
-    "Paragon_Paladin_06:17,10": 1,
-    "Paragon_Paladin_06:17,9": 1,
-    "Paragon_Paladin_06:17,8": 1,
+    "Paragon_Paladin_06:5,8": 1,
+    "Paragon_Paladin_06:5,7": 1,
+    "Paragon_Paladin_06:13,12": 1,
+    "Paragon_Paladin_06:10,13": 1,
+    "Paragon_Paladin_06:11,13": 1,
+    "Paragon_Paladin_06:12,13": 1,
+    "Paragon_Paladin_06:13,13": 1,
+    "Paragon_Paladin_06:14,12": 1,
+    "Paragon_Paladin_06:14,13": 1,
+    "Paragon_Paladin_06:10,6": 1,
+    "Paragon_Paladin_06:7,12": 1,
+    "Paragon_Paladin_06:4,7": 1,
+    "Paragon_Paladin_06:3,7": 1,
+    "Paragon_Paladin_06:4,8": 1,
+    "Paragon_Paladin_06:15,8": 1,
+    "Paragon_Paladin_06:15,7": 1,
+    "Paragon_Paladin_06:16,7": 1,
     "Paragon_Paladin_06:17,7": 1,
     "Paragon_Paladin_06:17,6": 1,
     "Paragon_Paladin_06:17,5": 1,
@@ -1209,140 +1234,153 @@
     "Paragon_Paladin_06:15,3": 1,
     "Paragon_Paladin_06:14,5": 1,
     "Paragon_Paladin_06:13,5": 1,
-    "Paragon_Paladin_06:12,5": 1,
-    "Paragon_Paladin_06:11,5": 1,
+    "Paragon_Paladin_06:13,6": 1,
+    "Paragon_Paladin_06:12,6": 1,
     "Paragon_Paladin_06:11,6": 1,
-    "Paragon_Paladin_06:10,6": 1,
-    "Paragon_Paladin_06:16,7": 1,
-    "Paragon_Paladin_06:15,7": 1,
-    "Paragon_Paladin_06:15,8": 1,
-    "Paragon_Paladin_06:14,8": 1,
-    "Paragon_Paladin_06:14,9": 1,
-    "Paragon_Paladin_06:13,9": 1,
-    "Paragon_Paladin_06:13,10": 1,
+    "Paragon_Paladin_06:17,10": 1,
+    "Paragon_Paladin_06:18,10": 1,
+    "Paragon_Paladin_06:19,10": 1,
     "Paragon_Paladin_06:13,11": 1,
-    "Paragon_Paladin_06:13,12": 1,
-    "Paragon_Paladin_06:13,13": 1,
-    "Paragon_Paladin_06:12,13": 1,
-    "Paragon_Paladin_06:12,14": 1,
-    "Paragon_Paladin_06:12,15": 1,
-    "Paragon_Paladin_06:11,15": 1,
-    "Paragon_Paladin_06:11,16": 1,
-    "Paragon_Paladin_06:11,17": 1,
     "Paragon_Paladin_06:10,17": 1,
     "Paragon_Paladin_06:10,18": 1,
     "Paragon_Paladin_06:10,19": 1,
-    "Paragon_Paladin_06:11,13": 1,
-    "Paragon_Paladin_06:10,13": 1,
     "Paragon_Paladin_06:9,13": 1,
     "Paragon_Paladin_06:8,13": 1,
     "Paragon_Paladin_06:7,13": 1,
-    "Paragon_Paladin_06:7,12": 1,
-    "Paragon_Paladin_06:7,9": 1,
-    "Paragon_Paladin_06:7,10": 1,
     "Paragon_Paladin_06:7,11": 1,
+    "Paragon_Paladin_06:8,9": 1,
+    "Paragon_Paladin_06:7,9": 1,
     "Paragon_Paladin_06:7,8": 1,
     "Paragon_Paladin_06:6,8": 1,
-    "Paragon_Paladin_06:5,8": 1,
-    "Paragon_Paladin_06:5,7": 1,
+    "Paragon_Paladin_06:11,16": 1,
+    "Paragon_Paladin_06:11,17": 1,
+    "Paragon_Paladin_06:12,14": 1,
+    "Paragon_Paladin_06:12,15": 1,
+    "Paragon_Paladin_06:12,10": 1,
+    "Paragon_Paladin_06:11,10": 1,
+    "Paragon_Paladin_06:7,10": 1,
+    "Paragon_Paladin_06:7,14": 1,
+    "Paragon_Paladin_06:11,12": 1,
+    "Paragon_Paladin_06:11,15": 1,
+    "Paragon_Paladin_06:14,8": 1,
+    "Paragon_Paladin_06:13,9": 1,
+    "Paragon_Paladin_06:13,10": 1,
+    "Paragon_Paladin_06:14,9": 1,
+    "Paragon_Paladin_06:17,9": 1,
+    "Paragon_Paladin_06:17,8": 1,
     "Paragon_Paladin_06:10,12": 1,
     "Paragon_Paladin_06:20,10": 1,
     "Paragon_Paladin_06:10,20": 1,
     "Paragon_Paladin_01:19,10": 1,
-    "Paragon_Paladin_01:19,9": 1,
-    "Paragon_Paladin_01:19,8": 1,
-    "Paragon_Paladin_01:19,7": 1,
-    "Paragon_Paladin_01:19,6": 1,
-    "Paragon_Paladin_01:19,5": 1,
-    "Paragon_Paladin_01:18,5": 1,
-    "Paragon_Paladin_01:17,5": 1,
-    "Paragon_Paladin_01:16,5": 1,
-    "Paragon_Paladin_01:15,4": 1,
-    "Paragon_Paladin_01:14,5": 1,
-    "Paragon_Paladin_01:15,3": 1,
-    "Paragon_Paladin_01:15,2": 1,
-    "Paragon_Paladin_01:14,2": 1,
-    "Paragon_Paladin_01:13,5": 1,
-    "Paragon_Paladin_01:12,5": 1,
-    "Paragon_Paladin_01:12,6": 1,
-    "Paragon_Paladin_01:12,7": 1,
-    "Paragon_Paladin_01:10,1": 1,
     "Paragon_Paladin_01:12,8": 1,
     "Paragon_Paladin_01:11,8": 1,
     "Paragon_Paladin_01:11,9": 1,
-    "Paragon_Paladin_01:12,9": 1,
-    "Paragon_Paladin_01:11,10": 1,
     "Paragon_Paladin_01:10,9": 1,
-    "Paragon_Paladin_01:9,9": 1,
-    "Paragon_Paladin_01:8,9": 1,
+    "Paragon_Paladin_01:12,9": 1,
     "Paragon_Paladin_01:8,10": 1,
     "Paragon_Paladin_01:8,11": 1,
     "Paragon_Paladin_01:7,11": 1,
     "Paragon_Paladin_01:7,12": 1,
     "Paragon_Paladin_01:6,12": 1,
     "Paragon_Paladin_01:6,13": 1,
-    "Paragon_Paladin_01:5,14": 1,
     "Paragon_Paladin_01:6,14": 1,
+    "Paragon_Paladin_01:5,14": 1,
     "Paragon_Paladin_01:5,15": 1,
-    "Paragon_Paladin_01:13,1": 1,
-    "Paragon_Paladin_01:12,1": 1,
-    "Paragon_Paladin_01:11,1": 1,
-    "Paragon_Paladin_01:13,2": 1,
+    "Paragon_Paladin_01:9,9": 1,
+    "Paragon_Paladin_01:8,9": 1,
+    "Paragon_Paladin_01:10,1": 1,
+    "Paragon_Paladin_01:15,7": 1,
+    "Paragon_Paladin_01:15,6": 1,
+    "Paragon_Paladin_01:15,4": 1,
+    "Paragon_Paladin_01:15,3": 1,
+    "Paragon_Paladin_01:10,2": 1,
+    "Paragon_Paladin_01:14,8": 1,
+    "Paragon_Paladin_01:15,8": 1,
+    "Paragon_Paladin_01:15,9": 1,
+    "Paragon_Paladin_01:17,6": 1,
+    "Paragon_Paladin_01:17,5": 1,
+    "Paragon_Paladin_01:18,5": 1,
+    "Paragon_Paladin_01:19,5": 1,
+    "Paragon_Paladin_01:20,5": 1,
+    "Paragon_Paladin_01:17,4": 1,
+    "Paragon_Paladin_01:14,5": 1,
+    "Paragon_Paladin_01:14,4": 1,
+    "Paragon_Paladin_01:15,2": 1,
+    "Paragon_Paladin_01:12,4": 1,
+    "Paragon_Paladin_01:11,4": 1,
+    "Paragon_Paladin_01:11,5": 1,
+    "Paragon_Paladin_01:13,6": 1,
+    "Paragon_Paladin_01:12,6": 1,
+    "Paragon_Paladin_01:12,7": 1,
+    "Paragon_Paladin_01:12,5": 1,
+    "Paragon_Paladin_01:10,3": 1,
+    "Paragon_Paladin_01:10,4": 1,
+    "Paragon_Paladin_01:13,5": 1,
+    "Paragon_Paladin_01:16,5": 1,
+    "Paragon_Paladin_01:15,10": 1,
+    "Paragon_Paladin_01:16,10": 1,
+    "Paragon_Paladin_01:17,10": 1,
+    "Paragon_Paladin_01:18,10": 1,
+    "Paragon_Paladin_01:7,9": 1,
+    "Paragon_Paladin_01:7,8": 1,
+    "Paragon_Paladin_01:6,8": 1,
+    "Paragon_Paladin_01:6,7": 1,
+    "Paragon_Paladin_01:5,7": 1,
     "Paragon_Paladin_01:15,5": 1,
     "Paragon_Paladin_01:10,0": 1,
     "Paragon_Paladin_01:20,10": 1,
-    "Paragon_Paladin_02:10,1": 1,
-    "Paragon_Paladin_02:10,2": 1,
-    "Paragon_Paladin_02:10,3": 1,
-    "Paragon_Paladin_02:11,3": 1,
+    "Paragon_Paladin_02:19,10": 1,
+    "Paragon_Paladin_02:18,10": 1,
+    "Paragon_Paladin_02:17,10": 1,
+    "Paragon_Paladin_02:16,11": 1,
+    "Paragon_Paladin_02:17,11": 1,
+    "Paragon_Paladin_02:15,12": 1,
+    "Paragon_Paladin_02:15,11": 1,
+    "Paragon_Paladin_02:15,13": 1,
+    "Paragon_Paladin_02:15,14": 1,
+    "Paragon_Paladin_02:16,13": 1,
+    "Paragon_Paladin_02:15,15": 1,
+    "Paragon_Paladin_02:16,15": 1,
+    "Paragon_Paladin_02:17,15": 1,
+    "Paragon_Paladin_02:16,16": 1,
+    "Paragon_Paladin_02:16,17": 1,
+    "Paragon_Paladin_02:17,17": 1,
+    "Paragon_Paladin_02:14,12": 1,
+    "Paragon_Paladin_02:13,12": 1,
     "Paragon_Paladin_02:12,3": 1,
     "Paragon_Paladin_02:13,3": 1,
     "Paragon_Paladin_02:14,3": 1,
     "Paragon_Paladin_02:14,2": 1,
-    "Paragon_Paladin_02:13,4": 1,
-    "Paragon_Paladin_02:14,4": 1,
     "Paragon_Paladin_02:15,3": 1,
-    "Paragon_Paladin_02:12,4": 1,
-    "Paragon_Paladin_02:12,5": 1,
-    "Paragon_Paladin_02:12,6": 1,
-    "Paragon_Paladin_02:10,6": 1,
-    "Paragon_Paladin_02:11,6": 1,
-    "Paragon_Paladin_02:9,6": 1,
+    "Paragon_Paladin_02:14,4": 1,
+    "Paragon_Paladin_02:13,4": 1,
+    "Paragon_Paladin_02:11,3": 1,
+    "Paragon_Paladin_02:10,3": 1,
+    "Paragon_Paladin_02:10,2": 1,
+    "Paragon_Paladin_02:10,1": 1,
     "Paragon_Paladin_02:8,6": 1,
     "Paragon_Paladin_02:8,7": 1,
     "Paragon_Paladin_02:8,8": 1,
-    "Paragon_Paladin_02:9,8": 1,
     "Paragon_Paladin_02:9,9": 1,
-    "Paragon_Paladin_02:12,8": 1,
-    "Paragon_Paladin_02:12,7": 1,
-    "Paragon_Paladin_02:12,9": 1,
-    "Paragon_Paladin_02:12,10": 1,
-    "Paragon_Paladin_02:12,11": 1,
-    "Paragon_Paladin_02:11,12": 1,
-    "Paragon_Paladin_02:10,12": 1,
-    "Paragon_Paladin_02:9,12": 1,
-    "Paragon_Paladin_02:13,12": 1,
-    "Paragon_Paladin_02:14,12": 1,
-    "Paragon_Paladin_02:15,12": 1,
-    "Paragon_Paladin_02:15,13": 1,
-    "Paragon_Paladin_02:15,14": 1,
-    "Paragon_Paladin_02:15,15": 1,
-    "Paragon_Paladin_02:17,15": 1,
-    "Paragon_Paladin_02:16,16": 1,
-    "Paragon_Paladin_02:17,17": 1,
-    "Paragon_Paladin_02:17,16": 1,
-    "Paragon_Paladin_02:7,6": 1,
+    "Paragon_Paladin_02:9,8": 1,
+    "Paragon_Paladin_02:8,5": 1,
     "Paragon_Paladin_02:7,5": 1,
     "Paragon_Paladin_02:6,5": 1,
-    "Paragon_Paladin_02:5,5": 1,
     "Paragon_Paladin_02:6,4": 1,
-    "Paragon_Paladin_02:15,11": 1,
-    "Paragon_Paladin_02:16,11": 1,
-    "Paragon_Paladin_02:16,10": 1,
-    "Paragon_Paladin_02:17,10": 1,
-    "Paragon_Paladin_02:18,10": 1,
-    "Paragon_Paladin_02:19,10": 1,
-    "Paragon_Paladin_02:15,16": 1,
+    "Paragon_Paladin_02:5,5": 1,
+    "Paragon_Paladin_02:12,11": 1,
+    "Paragon_Paladin_02:12,10": 1,
+    "Paragon_Paladin_02:12,9": 1,
+    "Paragon_Paladin_02:12,8": 1,
+    "Paragon_Paladin_02:12,7": 1,
+    "Paragon_Paladin_02:12,6": 1,
+    "Paragon_Paladin_02:12,4": 1,
+    "Paragon_Paladin_02:12,5": 1,
+    "Paragon_Paladin_02:11,6": 1,
+    "Paragon_Paladin_02:10,6": 1,
+    "Paragon_Paladin_02:9,6": 1,
+    "Paragon_Paladin_02:11,12": 1,
+    "Paragon_Paladin_02:11,10": 1,
     "Paragon_Paladin_02:12,12": 1,
     "Paragon_Paladin_02:10,0": 1,
     "Paragon_Paladin_02:20,10": 1,
@@ -1353,54 +1391,64 @@
     "Paragon_Paladin_09:13,2": 1,
     "Paragon_Paladin_09:13,3": 1,
     "Paragon_Paladin_09:13,4": 1,
+    "Paragon_Paladin_09:12,4": 1,
+    "Paragon_Paladin_09:11,4": 1,
     "Paragon_Paladin_09:13,5": 1,
-    "Paragon_Paladin_09:13,6": 1,
     "Paragon_Paladin_09:13,7": 1,
+    "Paragon_Paladin_09:14,7": 1,
+    "Paragon_Paladin_09:13,6": 1,
+    "Paragon_Paladin_09:12,7": 1,
+    "Paragon_Paladin_09:12,8": 1,
+    "Paragon_Paladin_09:12,9": 1,
+    "Paragon_Paladin_09:12,10": 1,
+    "Paragon_Paladin_09:10,9": 1,
+    "Paragon_Paladin_09:10,12": 1,
+    "Paragon_Paladin_09:10,11": 1,
+    "Paragon_Paladin_09:10,10": 1,
+    "Paragon_Paladin_09:11,10": 1,
+    "Paragon_Paladin_09:10,13": 1,
+    "Paragon_Paladin_09:10,14": 1,
+    "Paragon_Paladin_09:10,15": 1,
+    "Paragon_Paladin_09:9,15": 1,
+    "Paragon_Paladin_09:8,15": 1,
+    "Paragon_Paladin_09:7,15": 1,
+    "Paragon_Paladin_09:7,16": 1,
+    "Paragon_Paladin_09:6,16": 1,
+    "Paragon_Paladin_09:6,14": 1,
+    "Paragon_Paladin_09:7,14": 1,
+    "Paragon_Paladin_09:11,15": 1,
+    "Paragon_Paladin_09:12,15": 1,
+    "Paragon_Paladin_09:13,15": 1,
     "Paragon_Paladin_09:11,5": 1,
     "Paragon_Paladin_09:10,5": 1,
     "Paragon_Paladin_09:9,5": 1,
     "Paragon_Paladin_09:8,5": 1,
     "Paragon_Paladin_09:7,5": 1,
+    "Paragon_Paladin_09:8,6": 1,
+    "Paragon_Paladin_09:6,5": 1,
     "Paragon_Paladin_09:6,6": 1,
-    "Paragon_Paladin_09:6,8": 1,
     "Paragon_Paladin_09:6,7": 1,
+    "Paragon_Paladin_09:6,8": 1,
     "Paragon_Paladin_09:5,8": 1,
-    "Paragon_Paladin_09:5,10": 1,
     "Paragon_Paladin_09:5,9": 1,
     "Paragon_Paladin_09:4,10": 1,
     "Paragon_Paladin_09:5,11": 1,
-    "Paragon_Paladin_09:6,5": 1,
-    "Paragon_Paladin_09:12,7": 1,
-    "Paragon_Paladin_09:12,8": 1,
-    "Paragon_Paladin_09:12,9": 1,
-    "Paragon_Paladin_09:12,10": 1,
-    "Paragon_Paladin_09:11,10": 1,
-    "Paragon_Paladin_09:10,10": 1,
-    "Paragon_Paladin_09:10,11": 1,
-    "Paragon_Paladin_09:10,12": 1,
-    "Paragon_Paladin_09:10,13": 1,
-    "Paragon_Paladin_09:10,14": 1,
-    "Paragon_Paladin_09:10,15": 1,
-    "Paragon_Paladin_09:11,15": 1,
-    "Paragon_Paladin_09:12,15": 1,
-    "Paragon_Paladin_09:13,15": 1,
-    "Paragon_Paladin_09:9,15": 1,
-    "Paragon_Paladin_09:8,15": 1,
-    "Paragon_Paladin_09:7,15": 1,
-    "Paragon_Paladin_09:7,14": 1,
-    "Paragon_Paladin_09:6,14": 1,
-    "Paragon_Paladin_09:6,16": 1,
-    "Paragon_Paladin_09:7,16": 1,
-    "Paragon_Paladin_09:12,5": 1,
+    "Paragon_Paladin_09:5,10": 1,
+    "Paragon_Paladin_09:15,8": 1,
+    "Paragon_Paladin_09:14,8": 1,
+    "Paragon_Paladin_09:15,9": 1,
+    "Paragon_Paladin_09:16,10": 1,
+    "Paragon_Paladin_09:15,10": 1,
+    "Paragon_Paladin_09:15,11": 1,
     "Paragon_Paladin_09:10,6": 1,
     "Paragon_Paladin_09:10,0": 1
    },
    "glyphs": {
-    "Paragon_Paladin_00": "Rare_106_Willpower_Side",
-    "Paragon_Paladin_06": "Rare_011_Willpower_Side",
-    "Paragon_Paladin_01": "Rare_050_Willpower_Side",
-    "Paragon_Paladin_02": "Rare_106_Strength_Main",
-    "Paragon_Paladin_09": "Rare_020_Intelligence_Side"
+    "Paragon_Paladin_00": "Rare_020_Intelligence_Side",
+    "Paragon_Paladin_06": "Rare_106_Willpower_Side",
+    "Paragon_Paladin_01": "Rare_Challenger_Strength_Main",
+    "Paragon_Paladin_02": "Rare_011_Willpower_Side",
+    "Paragon_Paladin_09": "Rare_108_Intelligence_Side"
    },
    "glyphLv": {},
    "cap": 300,
@@ -1443,7 +1491,7 @@
   },
   "tc": {
    "skill": "Paladin_SpearOfTheHeavens",
-   "pay": "",
+   "pay": "UPGRADE_C_PROJ_PAYLOAD",
    "wd": 2000,
    "ws": 1,
    "base": 0,
@@ -1454,6 +1502,7 @@
     "crit": true,
     "vuln": true
    },
+   "wdAuto": 1,
    "tg": 3
   },
   "df": {

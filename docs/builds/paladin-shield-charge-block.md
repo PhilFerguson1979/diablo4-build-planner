@@ -1,6 +1,6 @@
 # Shield Charge, block engine (Paladin)
 
-*Made by the build agent on 2026-11-22. Everything below comes from the planner's maths and has not been checked in game.*
+*Made by the build agent on 2026-12-06. Everything below comes from the planner's maths and has not been checked in game.*
 
 ## The idea
 
@@ -8,33 +8,33 @@ Shield Charge's hits count as blocks, so every charge sets off the block payoffs
 
 ## Numbers
 
-- **Damage against elites:** 33.91 billion a second
-- **Build score:** 33.91 billion on packs, 24.86 billion on bosses
-- **Effective Life:** 770,972 (Life 29,981, Armor 30,167, Block 30%)
-- **Pit check:** kills an elite before it dies up to Pit 90; the starting build managed 70 by the same test. The planner's Pit model is harsher than the game, so use it to compare builds, not as a promise.
-- **Started from:** Shield Charge: build score 953.3 million on packs, 953.3 million on bosses, 110,615 Effective Life
+- **Damage against elites:** 128.97 billion a second
+- **Build score:** 128.97 billion on packs, 94.53 billion on bosses
+- **Effective Life:** 1.2 million (Life 29,981, Armor 34,550, Block 30%)
+- **Pit check:** kills an elite before it dies up to Pit 100; the starting build managed 70 by the same test. The planner's Pit model is harsher than the game, so use it to compare builds, not as a promise.
+- **Started from:** Shield Charge: build score 953.4 million on packs, 953.4 million on bosses, 111,107 Effective Life
 
 | Pit | Elite dies in | Elite kills you in | Biggest hit | Your Life |
 |---|---|---|---|---|
-| 60 | 0 s | 12.8 s | 3,656 | 29,981 |
-| 70 | 0 s | 8.1 s | 5,810 | 29,981 |
-| 80 | 0.2 s | 5.1 s | 9,234 | 29,981 |
-| 90 | 0.9 s | 3.2 s | 14,675 | 29,981 |
-| 100 | 4.1 s | 2 s | 23,321 | 29,981 |
-| 110 | 19.8 s | 1.3 s | 37,062 | 29,981 |
-| 120 | 317.6 s | 1 s | 46,848 | 29,981 |
-| 130 | 5101.3 s | 0.8 s | 59,217 | 29,981 |
-| 140 | 81926.3 s | 0.7 s | 74,852 | 29,981 |
-| 150 | 1315717.9 s | 0.5 s | 94,615 | 29,981 |
+| 60 | 0 s | 23.6 s | 2,939 | 29,981 |
+| 70 | 0 s | 13.8 s | 4,565 | 29,981 |
+| 80 | 0.1 s | 8.4 s | 7,089 | 29,981 |
+| 90 | 0.2 s | 5.3 s | 11,009 | 29,981 |
+| 100 | 1 s | 3.3 s | 17,097 | 29,981 |
+| 110 | 4.3 s | 2.1 s | 26,551 | 29,981 |
+| 120 | 74.6 s | 1.7 s | 33,168 | 29,981 |
+| 130 | 1291.4 s | 1.4 s | 41,433 | 29,981 |
+| 140 | 22365.9 s | 1.1 s | 51,759 | 29,981 |
+| 150 | 387349.7 s | 0.9 s | 64,657 | 29,981 |
 
 ## How it works
 
 - **Crowd control:** made by Aspect of Retribution, Shield Charge > Virtuous Charge, Aegis and Control; paid off by Exploiter's, Aspect of Retribution, Vanquishing and Control.
-- **Resolve (Juggernaut):** made by Shield Charge > Resolve; paid off by Aspect of the Juggernaut's Covenant, Aspect of Lapa's Scripture and Fortress.
+- **Resolve (Juggernaut):** made by Defiance Aura > Rite of Might, Defiance Aura > Rite of Prayer, Defiance Aura > Unstoppable and Shield Charge > Resolve; paid off by Aspect of the Juggernaut's Covenant, Aspect of Lapa's Scripture and Fortress.
 - **Thorns:** made by Aspect of Lapa's Scripture, Defiance Aura > Rite of Thorns, Aegis > Impunity and Clash > Punishment; paid off by Defiance Aura > Rite of Thorns and Clash > Punishment.
-- **Resource spending:** made by Clash and Clash > Faith Generation; paid off by Fanaticism Aura.
-- **Critical Strikes:** made by Fanaticism Aura; paid off by Fanaticism Aura > Rite of Vengeance, The Grandfather and Spirit.
-- **Fortify, Barrier, Healthy:** made by Aspect of the Protector; paid off by Outmatch and Imbiber.
+- **Resource spending:** made by Fanaticism Aura > Resource Generation, Clash and Clash > Faith Generation; paid off by Fanaticism Aura.
+- **Critical Strikes:** made by Fanaticism Aura and Locran's Talisman; paid off by Fanaticism Aura > Rite of Vengeance, The Grandfather and Locran's Talisman.
+- **Fortify, Barrier, Healthy:** made by Aspect of the Protector and Fanaticism Aura > Rite of Redemption; paid off by Outmatch and Imbiber.
 
 ### Payoffs with nothing to trigger them
 
@@ -51,12 +51,12 @@ Shield Charge's hits count as blocks, so every charge sets off the block payoffs
 
 ## Skills
 
-- Defiance Aura r19 [Rite of Thorns, Maximum Life, Potency]
-- Shield Charge r15 [Virtuous Charge, Resolve, Hit Count As Blocking]
-- Aegis r15 [Impunity, Duration, Cooldown Reduction]
-- Fanaticism Aura r20 [Rite of Vengeance, Extra Passive Stack, Potency]
-- Clash r4 [Punishment, Faith Generation, Crusader's March Effectiveness]
-- Fortress r15 [Barricade, Unstoppable, Resolve Damage Bonus]
+- Defiance Aura r13 [Rite of Might, Rite of Prayer, Rite of Thorns, Maximum Life, Bonus Healing, Potency, Unstoppable]
+- Shield Charge r18 [Virtuous Charge, Resolve, Hit Count As Blocking]
+- Aegis r18 [Impunity, Duration, Cooldown Reduction]
+- Fanaticism Aura r14 [Rite of Vengeance, Rite of Humility, Rite of Redemption, Additional Maximum Resource, Extra Passive Stack, Resource Generation, Potency]
+- Clash r7 [Punishment, Faith Generation, Crusader's March Effectiveness]
+- Fortress r18 [Barricade, Unstoppable, Resolve Damage Bonus]
 
 ## Gear to chase
 
@@ -87,29 +87,29 @@ Affixes are in the order the agent picked them, most valuable first. Get the ite
 
 | Element | Damage reduction | Effective Life |
 |---|---|---|
-| Physical | 87.5% | 239,465 |
-| Fire | 97.9% | 1.5 million |
-| Lightning | 97.9% | 1.5 million |
-| Cold | 87.5% | 239,465 |
-| Poison | 97.9% | 1.5 million |
-| Shadow | 98.1% | 1.6 million |
+| Physical | 91.8% | 364,903 |
+| Fire | 98.7% | 2.4 million |
+| Lightning | 98.7% | 2.4 million |
+| Cold | 91.8% | 364,903 |
+| Poison | 98.7% | 2.4 million |
+| Shadow | 98.8% | 2.6 million |
 
-Best next defensive affixes: Damage Reduction (+17.6% Effective Life), Maximum Life (+15.7% Effective Life), All Resistance (+11.6% Effective Life), Armor (+-14.8% Effective Life).
+Best next defensive affixes: Damage Reduction (+17.6% Effective Life), Maximum Life (+15.7% Effective Life), All Resistance (+11.5% Effective Life), Armor (+-20.1% Effective Life).
 
 ## Paragon
 
 - **Boards:** Start, Relentless, Castle, Shield Bearer and Beacon (layout from Shield Charge, block engine (Agent search))
-- **Glyphs:** Outmatch on Start (level 75), Imbiber on Relentless (level 75), Spirit on Castle (level 75), Retribution on Shield Bearer (level 75), Control on Beacon (level 75)
+- **Glyphs:** Outmatch on Start (level 75), Imbiber on Relentless (level 75), Challenger on Castle (level 75), Retribution on Shield Bearer (level 75), Control on Beacon (level 75)
 
 ## Charms
 
 - **Seal:** Seal of the Diamond Mind
-- Rare charm: 15%[x] Critical Strike Damage; 15%[x] Vulnerable Damage
+- Set: Cathan's Iron Conviction (+3 to Aura Skills; +100 All Stats)
+- Set: Cathan's Iron Conviction (+3 to Aura Skills; +100 All Stats)
+- Set: Cathan's Iron Conviction (15%[x] Critical Strike Damage; 15%[x] Vulnerable Damage)
+- Unique: Hellfire Torch
 - Unique: The Grandfather
-- Rare charm: +3 to Aura Skills; +100 All Stats
-- Rare charm: +100 All Stats; +3 to Aura Skills
-- Rare charm: +100 All Stats; +3 to Aura Skills
-- Rare charm: +100 All Stats; +3 to Aura Skills
+- Unique: Locran's Talisman
 
 ## Mercenaries
 
@@ -125,7 +125,9 @@ Best next defensive affixes: Damage Reduction (+17.6% Effective Life), Maximum L
 - gear searched (2 passes)
 - paragon boards from Shield Charge, block engine (Agent search)
 - gear searched again with the new boards
+- Paragon_Paladin_01: Spirit -> Challenger
 - reinforcement Aldkin -> Aldkin (Mercenary_CursedChild_Wither)
-- charms: The Grandfather
+- charms: Cathan's Iron Conviction 5-piece
+- talisman: Seal of the Diamond Mind (unique swap), Cathan's Iron Conviction 5-piece (+Torch), Hellfire Torch, The Grandfather, Locran's Talisman (179 layouts tried)
 - glyphs, mercenaries and charms searched
-- took 4 seconds
+- took 1989 seconds

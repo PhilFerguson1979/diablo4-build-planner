@@ -39,3 +39,4 @@ A full search takes several minutes on two cores, because it tries every item in
 - tools/drift-fix.js corrects for the extractor in tools/ being a slightly different version from the one that built the shipped files (it let 59 broken "All Stats" tempers in and missed 7 real ones).
 - tools/paragon.js reads glyphs 3.3 renamed (Rare_Str_Generic is Challenger) under their old ids, so saved builds keep working.
 - Library scores (data/library-scores.js) were rerun on Season 16 for all 269 variants.
+- 6 Dec: the 8 Paladin lab searches (Divine Lance full and Grief, Shield Bash Bastion, Fist full, Brandish, Shield Charge block, Grief Auradin and its boss version) were rerun on Season 16 and saved; library scores rerun.

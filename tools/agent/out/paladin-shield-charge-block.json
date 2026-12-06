@@ -37,52 +37,52 @@
   "Fanaticism Aura"
  ],
  "dmg": {
-  "start": 953250713,
-  "main": 33914752806,
+  "start": 953400964,
+  "main": 128973192843,
   "procs": [],
-  "total": 33914752806,
-  "pack": 33914752806,
-  "boss": 24858444164,
+  "total": 128973192843,
+  "pack": 128973192843,
+  "boss": 94533282647,
   "bestSkill": "Shield Charge"
  },
  "def": {
-  "start": 110615,
-  "ehp": 770972,
+  "start": 111107,
+  "ehp": 1245349,
   "life": 29981,
-  "armor": 30167,
-  "armorDR": 77,
+  "armor": 34550,
+  "armorDR": 78.4,
   "block": 30,
   "dodge": 0,
   "elems": [
    {
     "el": "Physical",
-    "dr": 87.5,
-    "ehp": 239465
+    "dr": 91.8,
+    "ehp": 364903
    },
    {
     "el": "Fire",
-    "dr": 97.9,
-    "ehp": 1450914
+    "dr": 98.7,
+    "ehp": 2385120
    },
    {
     "el": "Lightning",
-    "dr": 97.9,
-    "ehp": 1450914
+    "dr": 98.7,
+    "ehp": 2385120
    },
    {
     "el": "Cold",
-    "dr": 87.5,
-    "ehp": 239465
+    "dr": 91.8,
+    "ehp": 364903
    },
    {
     "el": "Poison",
-    "dr": 97.9,
-    "ehp": 1450914
+    "dr": 98.7,
+    "ehp": 2385120
    },
    {
     "el": "Shadow",
-    "dr": 98.1,
-    "ehp": 1579250
+    "dr": 98.8,
+    "ehp": 2570830
    }
   ],
   "overCap": [],
@@ -97,11 +97,11 @@
    },
    {
     "affix": "All Resistance",
-    "gain": 11.6
+    "gain": 11.5
    },
    {
     "affix": "Armor",
-    "gain": -14.8
+    "gain": -20.1
    }
   ]
  },
@@ -181,89 +181,99 @@
   {
    "tier": 60,
    "eliteTTK": 0,
-   "eliteKillsYouIn": 12.8,
-   "biggestHit": 3656,
+   "crushing": false,
+   "eliteKillsYouIn": 23.6,
+   "biggestHit": 2939,
    "life": 29981,
    "ok": true
   },
   {
    "tier": 70,
    "eliteTTK": 0,
-   "eliteKillsYouIn": 8.1,
-   "biggestHit": 5810,
+   "crushing": false,
+   "eliteKillsYouIn": 13.8,
+   "biggestHit": 4565,
    "life": 29981,
    "ok": true
   },
   {
    "tier": 80,
-   "eliteTTK": 0.2,
-   "eliteKillsYouIn": 5.1,
-   "biggestHit": 9234,
+   "eliteTTK": 0.1,
+   "crushing": false,
+   "eliteKillsYouIn": 8.4,
+   "biggestHit": 7089,
    "life": 29981,
    "ok": true
   },
   {
    "tier": 90,
-   "eliteTTK": 0.9,
-   "eliteKillsYouIn": 3.2,
-   "biggestHit": 14675,
+   "eliteTTK": 0.2,
+   "crushing": false,
+   "eliteKillsYouIn": 5.3,
+   "biggestHit": 11009,
    "life": 29981,
    "ok": true
   },
   {
    "tier": 100,
-   "eliteTTK": 4.1,
-   "eliteKillsYouIn": 2,
-   "biggestHit": 23321,
+   "eliteTTK": 1,
+   "crushing": false,
+   "eliteKillsYouIn": 3.3,
+   "biggestHit": 17097,
    "life": 29981,
-   "ok": false
+   "ok": true
   },
   {
    "tier": 110,
-   "eliteTTK": 19.8,
-   "eliteKillsYouIn": 1.3,
-   "biggestHit": 37062,
+   "eliteTTK": 4.3,
+   "crushing": false,
+   "eliteKillsYouIn": 2.1,
+   "biggestHit": 26551,
    "life": 29981,
    "ok": false
   },
   {
    "tier": 120,
-   "eliteTTK": 317.6,
-   "eliteKillsYouIn": 1,
-   "biggestHit": 46848,
+   "eliteTTK": 74.6,
+   "crushing": false,
+   "eliteKillsYouIn": 1.7,
+   "biggestHit": 33168,
    "life": 29981,
    "ok": false
   },
   {
    "tier": 130,
-   "eliteTTK": 5101.3,
-   "eliteKillsYouIn": 0.8,
-   "biggestHit": 59217,
+   "eliteTTK": 1291.4,
+   "crushing": false,
+   "eliteKillsYouIn": 1.4,
+   "biggestHit": 41433,
    "life": 29981,
    "ok": false
   },
   {
    "tier": 140,
-   "eliteTTK": 81926.3,
-   "eliteKillsYouIn": 0.7,
-   "biggestHit": 74852,
+   "eliteTTK": 22365.9,
+   "crushing": false,
+   "eliteKillsYouIn": 1.1,
+   "biggestHit": 51759,
    "life": 29981,
    "ok": false
   },
   {
    "tier": 150,
-   "eliteTTK": 1315717.9,
-   "eliteKillsYouIn": 0.5,
-   "biggestHit": 94615,
+   "eliteTTK": 387349.7,
+   "crushing": false,
+   "eliteKillsYouIn": 0.9,
+   "biggestHit": 64657,
    "life": 29981,
    "ok": false
   }
  ],
- "pitHold": 90,
+ "pitHold": 100,
  "pitHoldStart": 70,
  "startScore": {
-  "pack": 953250713,
-  "boss": 953250713
+  "pack": 953400964,
+  "boss": 953400964
  },
  "rot": [
   {
@@ -557,7 +567,7 @@
   },
   {
    "board": "Castle",
-   "glyph": "Spirit",
+   "glyph": "Challenger",
    "level": 75
   },
   {
@@ -581,7 +591,27 @@
  "paraFrom": "Shield Charge, block engine (Agent search)",
  "charms": [
   {
-   "kind": "rare",
+   "kind": "set",
+   "name": "Cathan's Iron Conviction",
+   "piece": "Talisman_Charm_Set_Pala_05_01",
+   "aff": [
+    "+3 to Aura Skills",
+    "+100 All Stats"
+   ]
+  },
+  {
+   "kind": "set",
+   "name": "Cathan's Iron Conviction",
+   "piece": "Talisman_Charm_Set_Pala_05_02",
+   "aff": [
+    "+3 to Aura Skills",
+    "+100 All Stats"
+   ]
+  },
+  {
+   "kind": "set",
+   "name": "Cathan's Iron Conviction",
+   "piece": "Talisman_Charm_Set_Pala_05_03",
    "aff": [
     "15%[x] Critical Strike Damage",
     "15%[x] Vulnerable Damage"
@@ -589,35 +619,15 @@
   },
   {
    "kind": "unique",
+   "name": "Hellfire Torch"
+  },
+  {
+   "kind": "unique",
    "name": "The Grandfather"
   },
   {
-   "kind": "rare",
-   "aff": [
-    "+3 to Aura Skills",
-    "+100 All Stats"
-   ]
-  },
-  {
-   "kind": "rare",
-   "aff": [
-    "+100 All Stats",
-    "+3 to Aura Skills"
-   ]
-  },
-  {
-   "kind": "rare",
-   "aff": [
-    "+100 All Stats",
-    "+3 to Aura Skills"
-   ]
-  },
-  {
-   "kind": "rare",
-   "aff": [
-    "+100 All Stats",
-    "+3 to Aura Skills"
-   ]
+   "kind": "unique",
+   "name": "Locran's Talisman"
   }
  ],
  "seal": "Seal of the Diamond Mind",
@@ -643,12 +653,12 @@
   "leftOut": 15
  },
  "skills": [
-  "Defiance Aura r19 [Rite of Thorns, Maximum Life, Potency]",
-  "Shield Charge r15 [Virtuous Charge, Resolve, Hit Count As Blocking]",
-  "Aegis r15 [Impunity, Duration, Cooldown Reduction]",
-  "Fanaticism Aura r20 [Rite of Vengeance, Extra Passive Stack, Potency]",
-  "Clash r4 [Punishment, Faith Generation, Crusader's March Effectiveness]",
-  "Fortress r15 [Barricade, Unstoppable, Resolve Damage Bonus]"
+  "Defiance Aura r13 [Rite of Might, Rite of Prayer, Rite of Thorns, Maximum Life, Bonus Healing, Potency, Unstoppable]",
+  "Shield Charge r18 [Virtuous Charge, Resolve, Hit Count As Blocking]",
+  "Aegis r18 [Impunity, Duration, Cooldown Reduction]",
+  "Fanaticism Aura r14 [Rite of Vengeance, Rite of Humility, Rite of Redemption, Additional Maximum Resource, Extra Passive Stack, Resource Generation, Potency]",
+  "Clash r7 [Punishment, Faith Generation, Crusader's March Effectiveness]",
+  "Fortress r18 [Barricade, Unstoppable, Resolve Damage Bonus]"
  ],
  "bar": [
   "Fortress",
@@ -666,11 +676,13 @@
   "gear searched (2 passes)",
   "paragon boards from Shield Charge, block engine (Agent search)",
   "gear searched again with the new boards",
+  "Paragon_Paladin_01: Spirit -> Challenger",
   "reinforcement Aldkin -> Aldkin (Mercenary_CursedChild_Wither)",
-  "charms: The Grandfather",
+  "charms: Cathan's Iron Conviction 5-piece",
+  "talisman: Seal of the Diamond Mind (unique swap), Cathan's Iron Conviction 5-piece (+Torch), Hellfire Torch, The Grandfather, Locran's Talisman (179 layouts tried)",
   "glyphs, mercenaries and charms searched"
  ],
- "secs": 4,
+ "secs": 1989,
  "st": {
   "v": 1,
   "cls": "Paladin",
@@ -1048,11 +1060,31 @@
    "seal": "Talisman_Seal_MythicUnique_03",
    "count": {},
    "horadric": {},
-   "torch": "",
+   "torch": "Talisman_Pala_05",
    "uniques": [],
    "sockets": [
     {
-     "t": "r",
+     "t": "set",
+     "id": "Talisman_Pala_05",
+     "piece": "Talisman_Charm_Set_Pala_05_01",
+     "aff": [
+      "Talisman_Charm_SkillRankBonus_Paladin_Category_Aura",
+      "Talisman_Charm_CoreStats_All"
+     ]
+    },
+    {
+     "t": "set",
+     "id": "Talisman_Pala_05",
+     "piece": "Talisman_Charm_Set_Pala_05_02",
+     "aff": [
+      "Talisman_Charm_SkillRankBonus_Paladin_Category_Aura",
+      "Talisman_Charm_CoreStats_All"
+     ]
+    },
+    {
+     "t": "set",
+     "id": "Talisman_Pala_05",
+     "piece": "Talisman_Charm_Set_Pala_05_03",
      "aff": [
       "Talisman_Charm_Virtue_Bravery",
       "Talisman_Charm_Virtue_Wrath"
@@ -1060,41 +1092,21 @@
     },
     {
      "t": "u",
+     "id": "S15_HELLFIRE_TORCH",
+     "aff": []
+    },
+    {
+     "t": "u",
      "id": "Talisman_Charm_Unique_2HSword_Unique_Generic_001",
-     "aff": [
-      "Talisman_Charm_CoreStats_All",
-      "Talisman_Charm_SkillRankBonus_Paladin_Category_Aura"
-     ]
+     "aff": []
     },
     {
-     "t": "r",
-     "aff": [
-      "Talisman_Charm_SkillRankBonus_Paladin_Category_Aura",
-      "Talisman_Charm_CoreStats_All"
-     ]
-    },
-    {
-     "t": "r",
-     "aff": [
-      "Talisman_Charm_CoreStats_All",
-      "Talisman_Charm_SkillRankBonus_Paladin_Category_Aura"
-     ]
-    },
-    {
-     "t": "r",
-     "aff": [
-      "Talisman_Charm_CoreStats_All",
-      "Talisman_Charm_SkillRankBonus_Paladin_Category_Aura"
-     ]
-    },
-    {
-     "t": "r",
-     "aff": [
-      "Talisman_Charm_CoreStats_All",
-      "Talisman_Charm_SkillRankBonus_Paladin_Category_Aura"
-     ]
+     "t": "u",
+     "id": "Talisman_Charm_Unique_S05_BSK_Amulet_Unique_Generic_001",
+     "aff": []
     }
-   ]
+   ],
+   "sealSwap": true
   },
   "calc": {
    "cd": {
@@ -1474,7 +1486,7 @@
    "glyphs": {
     "Paragon_Paladin_00": "Rare_049_Strength_Main",
     "Paragon_Paladin_06": "Rare_011_Willpower_Side",
-    "Paragon_Paladin_01": "Rare_050_Willpower_Side",
+    "Paragon_Paladin_01": "Rare_Challenger_Strength_Main",
     "Paragon_Paladin_02": "Rare_106_Strength_Main",
     "Paragon_Paladin_09": "Rare_020_Intelligence_Side"
    },
@@ -1503,7 +1515,7 @@
      11,
      12,
      14,
-     15
+     16
     ],
     "BountyHunter": [
      2,
@@ -1552,7 +1564,7 @@
   },
   "tc": {
    "skill": "Paladin_ShieldCharge_Channel_Short",
-   "pay": "",
+   "pay": "THORNS:HIT",
    "wd": 2000,
    "ws": 1,
    "base": 0,
@@ -1563,6 +1575,7 @@
     "crit": true,
     "vuln": true
    },
+   "wdAuto": 1,
    "tg": 3
   },
   "df": {

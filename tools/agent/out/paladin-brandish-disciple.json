@@ -20,52 +20,52 @@
   "Defiance Aura"
  ],
  "dmg": {
-  "start": 46973169,
-  "main": 265747484872,
+  "start": 48800061,
+  "main": 287536027794,
   "procs": [],
-  "total": 265747484872,
-  "pack": 265747484872,
-  "boss": 190356787437,
+  "total": 287536027794,
+  "pack": 287536027794,
+  "boss": 205961328660,
   "bestSkill": "Brandish"
  },
  "def": {
-  "start": 159129,
-  "ehp": 457109,
-  "life": 22457,
-  "armor": 38090,
-  "armorDR": 79.4,
+  "start": 161897,
+  "ehp": 424231,
+  "life": 24426,
+  "armor": 33792,
+  "armorDR": 78.2,
   "block": 28,
   "dodge": 0,
   "elems": [
    {
     "el": "Physical",
-    "dr": 86,
-    "ehp": 160105
+    "dr": 85.2,
+    "ehp": 164762
    },
    {
     "el": "Fire",
-    "dr": 97.6,
-    "ehp": 952115
+    "dr": 96.6,
+    "ehp": 716406
    },
    {
     "el": "Lightning",
-    "dr": 86,
-    "ehp": 160105
+    "dr": 85.2,
+    "ehp": 164762
    },
    {
     "el": "Cold",
-    "dr": 86,
-    "ehp": 160105
+    "dr": 85.2,
+    "ehp": 164762
    },
    {
     "el": "Poison",
-    "dr": 86,
-    "ehp": 160105
+    "dr": 85.2,
+    "ehp": 164762
    },
    {
     "el": "Shadow",
-    "dr": 97.6,
-    "ehp": 952115
+    "dr": 97.5,
+    "ehp": 968899
    }
   ],
   "overCap": [],
@@ -80,11 +80,11 @@
    },
    {
     "affix": "All Resistance",
-    "gain": 10.8
+    "gain": 12.5
    },
    {
     "affix": "Armor",
-    "gain": -12.9
+    "gain": -11
    }
   ]
  },
@@ -92,7 +92,7 @@
   {
    "id": "as",
    "stat": "Attack Speed Bonus",
-   "v": 13.8,
+   "v": 3.8,
    "cap": 100,
    "at": false
   },
@@ -165,98 +165,98 @@
    "tier": 60,
    "eliteTTK": 0,
    "crushing": false,
-   "eliteKillsYouIn": 13.8,
-   "biggestHit": 4096,
-   "life": 22457,
+   "eliteKillsYouIn": 10.3,
+   "biggestHit": 5304,
+   "life": 24426,
    "ok": true
   },
   {
    "tier": 70,
    "eliteTTK": 0,
    "crushing": false,
-   "eliteKillsYouIn": 7.5,
-   "biggestHit": 6509,
-   "life": 22457,
+   "eliteKillsYouIn": 6,
+   "biggestHit": 8237,
+   "life": 24426,
    "ok": true
   },
   {
    "tier": 80,
    "eliteTTK": 0,
    "crushing": false,
-   "eliteKillsYouIn": 4.4,
-   "biggestHit": 10345,
-   "life": 22457,
+   "eliteKillsYouIn": 3.6,
+   "biggestHit": 12792,
+   "life": 24426,
    "ok": true
   },
   {
    "tier": 90,
    "eliteTTK": 0.1,
    "crushing": false,
-   "eliteKillsYouIn": 2.7,
-   "biggestHit": 16440,
-   "life": 22457,
+   "eliteKillsYouIn": 2.3,
+   "biggestHit": 19865,
+   "life": 24426,
    "ok": true
   },
   {
    "tier": 100,
-   "eliteTTK": 0.5,
+   "eliteTTK": 0.4,
    "crushing": false,
-   "eliteKillsYouIn": 1.6,
-   "biggestHit": 26127,
-   "life": 22457,
+   "eliteKillsYouIn": 1.4,
+   "biggestHit": 30850,
+   "life": 24426,
    "ok": true
   },
   {
    "tier": 110,
-   "eliteTTK": 2.5,
+   "eliteTTK": 1.9,
    "crushing": false,
-   "eliteKillsYouIn": 1,
-   "biggestHit": 41522,
-   "life": 22457,
+   "eliteKillsYouIn": 0.9,
+   "biggestHit": 47908,
+   "life": 24426,
    "ok": false
   },
   {
    "tier": 120,
-   "eliteTTK": 40.5,
+   "eliteTTK": 33.4,
    "crushing": false,
    "eliteKillsYouIn": 0.8,
-   "biggestHit": 52485,
-   "life": 22457,
+   "biggestHit": 59847,
+   "life": 24426,
    "ok": false
   },
   {
    "tier": 130,
-   "eliteTTK": 651,
+   "eliteTTK": 579.3,
    "crushing": false,
-   "eliteKillsYouIn": 0.7,
-   "biggestHit": 66343,
-   "life": 22457,
+   "eliteKillsYouIn": 0.6,
+   "biggestHit": 74762,
+   "life": 24426,
    "ok": false
   },
   {
    "tier": 140,
-   "eliteTTK": 10455.5,
+   "eliteTTK": 10032.1,
    "crushing": false,
    "eliteKillsYouIn": 0.5,
-   "biggestHit": 83859,
-   "life": 22457,
+   "biggestHit": 93393,
+   "life": 24426,
    "ok": false
   },
   {
    "tier": 150,
-   "eliteTTK": 167912.2,
+   "eliteTTK": 173744.2,
    "crushing": false,
-   "eliteKillsYouIn": 0.4,
-   "biggestHit": 106000,
-   "life": 22457,
+   "eliteKillsYouIn": 0.3,
+   "biggestHit": 116666,
+   "life": 24426,
    "ok": false
   }
  ],
  "pitHold": 100,
  "pitHoldStart": 60,
  "startScore": {
-  "pack": 46973169,
-  "boss": 46973169
+  "pack": 48800061,
+  "boss": 48800061
  },
  "rot": [
   {
@@ -324,17 +324,17 @@
   {
    "slot": "helm",
    "slotName": "Helm",
-   "item": "Crown of Lucion",
-   "kind": "unique",
+   "item": "Exploiter's",
+   "kind": "aspect",
    "mythic": false,
    "fixed": [],
    "affixes": [
-    "+121 Strength (guaranteed)",
-    "+1,450 Maximum Life",
     "+2,800 Shadow Resistance",
-    "+100 All Stats"
+    "+1,450 Maximum Life",
+    "+121 Strength",
+    "+1,225 Armor"
    ],
-   "enchant": "7% Resource Cost Reduction",
+   "enchant": "",
    "tempers": [
     "+2,000 Armor"
    ],
@@ -350,12 +350,12 @@
    "affixes": [
     "+121 Strength (guaranteed)",
     "+2,500 Armor",
-    "+1,450 Maximum Life",
-    "+2,800 Shadow Resistance"
+    "+2,800 Shadow Resistance",
+    "+1,450 Maximum Life"
    ],
    "enchant": "",
    "tempers": [
-    "+2,000 Armor"
+    "+1,500 Maximum Life"
    ],
    "gems": []
   },
@@ -389,7 +389,7 @@
     "+3 to Brandish",
     "+2,500 Armor",
     "+1,450 Maximum Life",
-    "+2,800 Fire Resistance"
+    "+121 Strength"
    ],
    "enchant": "",
    "tempers": [
@@ -409,19 +409,19 @@
   {
    "slot": "boots",
    "slotName": "Boots",
-   "item": "Exploiter's",
+   "item": "Aspect of Retribution",
    "kind": "aspect",
    "mythic": false,
    "fixed": [],
    "affixes": [
+    "+2,800 Fire Resistance",
     "+1,450 Maximum Life",
     "+121 Strength",
-    "+2,800 Fire Resistance",
     "+100 All Stats"
    ],
    "enchant": "",
    "tempers": [
-    "+10% Defiance Aura Potency"
+    "+10% Fanaticism Aura Potency"
    ],
    "gems": []
   },
@@ -447,7 +447,7 @@
   {
    "slot": "ring1",
    "slotName": "Ring",
-   "item": "Vanquishing",
+   "item": "Aspect of the Moonrise",
    "kind": "aspect",
    "mythic": false,
    "fixed": [],
@@ -455,7 +455,7 @@
     "+5% Critical Strike Chance",
     "x25% Critical Strike Damage Multiplier",
     "x14% Vulnerable Damage Multiplier",
-    "+1,450 Maximum Life"
+    "x10% All Damage Multiplier"
    ],
    "enchant": "",
    "tempers": [
@@ -466,7 +466,7 @@
   {
    "slot": "ring2",
    "slotName": "Ring",
-   "item": "Aspect of the Expectant",
+   "item": "Vanquishing",
    "kind": "aspect",
    "mythic": false,
    "fixed": [],
@@ -562,7 +562,7 @@
    "piece": "Talisman_Charm_Set_Pala_04_02",
    "aff": [
     "+3 to Brandish",
-    "+10% Attack Speed"
+    "+3 to Disciple Skills"
    ]
   },
   {
@@ -614,9 +614,9 @@
   "Defiance Aura r11 [Rite of Might, Maximum Life, Bonus Healing]",
   "Aegis r18 [Stay Resolute, Duration, Cooldown Reduction]",
   "Fanaticism Aura r18 [Rite of Humility, Extra Passive Stack, Potency]",
-  "Brandish r30 [Sword of Mastery, Cast Speed, Damage Increase]",
-  "Arbiter of Justice r8 [Seraph's Wings, Wing Strike Recast, Movement Speed]",
-  "Condemn r4 [Gather the Guilty, Cooldown Reduction, Movement Speed]"
+  "Brandish r33 [Sword of Mastery, Cast Speed, Damage Increase]",
+  "Arbiter of Justice r11 [Seraph's Wings, Wing Strike Recast, Movement Speed]",
+  "Condemn r7 [Gather the Guilty, Cooldown Reduction, Movement Speed]"
  ],
  "bar": [
   "Condemn",
@@ -634,13 +634,13 @@
   "gear searched (2 passes)",
   "paragon boards from Argent Veil, Divine Lance (Agent search)",
   "gear searched again with the new boards",
-  "Paragon_Paladin_06: Spirit -> Arbiter",
   "hired Raheir -> Varyana",
   "reinforcement Aldkin -> Aldkin (Mercenary_CursedChild_Wither)",
   "charms: Light's Epiphany 5-piece",
+  "talisman: Seal of the Diamond Mind (unique swap), Light's Epiphany 5-piece (+Torch), Hellfire Torch, Locran's Talisman, The Furnace (107 layouts tried)",
   "glyphs, mercenaries and charms searched"
  ],
- "secs": 3,
+ "secs": 1801,
  "st": {
   "v": 1,
   "cls": "Paladin",
@@ -710,7 +710,7 @@
    "ring1": {
     "item": {
      "t": "aspect",
-     "id": "legendary_sorc_129"
+     "id": "legendary_generic_120"
     },
     "affixes": [
      {
@@ -723,7 +723,7 @@
       "id": "S04_Damage_to_Vulnerable"
      },
      {
-      "id": "S04_Life"
+      "id": "S04_Damage_All"
      }
     ],
     "tempers": [
@@ -782,22 +782,21 @@
    },
    "helm": {
     "item": {
-     "t": "u",
-     "id": "S05_BSK_Helm_Unique_Generic_001"
+     "t": "aspect",
+     "id": "Legendary_Generic_111"
     },
     "affixes": [
      {
-      "id": "S04_CoreStat_Strength",
-      "g": 1
+      "id": "S04_Resistance_Single_Shadow"
      },
      {
       "id": "S04_Life"
      },
      {
-      "id": "S04_Resistance_Single_Shadow"
+      "id": "S04_CoreStat_Strength"
      },
      {
-      "id": "S04_CoreStats_All"
+      "id": "S04_Armor"
      }
     ],
     "tempers": [
@@ -826,16 +825,16 @@
       "id": "X2_Armor_Greater"
      },
      {
-      "id": "S04_Life"
+      "id": "S04_Resistance_Single_Shadow"
      },
      {
-      "id": "S04_Resistance_Single_Shadow"
+      "id": "S04_Life"
      }
     ],
     "tempers": [
      {
       "rid": "Tempering_Generic_Defensive_Simple_Tier3",
-      "oid": "Tempered_Generic_Armor_Tier3"
+      "oid": "Tempered_Generic_LifeMax_Tier3"
      }
     ],
     "gems": [],
@@ -879,7 +878,7 @@
    "ring2": {
     "item": {
      "t": "aspect",
-     "id": "legendary_generic_067"
+     "id": "legendary_sorc_129"
     },
     "affixes": [
      {
@@ -923,7 +922,7 @@
       "id": "S04_Life"
      },
      {
-      "id": "S04_Resistance_Single_Fire"
+      "id": "S04_CoreStat_Strength"
      }
     ],
     "tempers": [
@@ -950,17 +949,17 @@
    "boots": {
     "item": {
      "t": "aspect",
-     "id": "Legendary_Generic_111"
+     "id": "legendary_generic_038_x2"
     },
     "affixes": [
+     {
+      "id": "S04_Resistance_Single_Fire"
+     },
      {
       "id": "S04_Life"
      },
      {
       "id": "S04_CoreStat_Strength"
-     },
-     {
-      "id": "S04_Resistance_Single_Fire"
      },
      {
       "id": "S04_CoreStats_All"
@@ -969,7 +968,7 @@
     "tempers": [
      {
       "rid": "Tempering_Paladin_Utility_Aura_Tier3",
-      "oid": "Tempered_Special_Type_Aura_Paladin_Potency_Defiance_Tier3"
+      "oid": "Tempered_Special_Type_Aura_Paladin_Potency_Fanaticism_Tier3"
      }
     ],
     "gems": [],
@@ -1001,7 +1000,7 @@
      "piece": "Talisman_Charm_Set_Pala_04_02",
      "aff": [
       "Talisman_Charm_SkillRankBonus_Paladin_Basic_Brandish",
-      "Talisman_Charm_Virtue_Haste"
+      "Talisman_Charm_SkillRankBonus_Paladin_Category_Disciple"
      ]
     },
     {
@@ -1497,9 +1496,12 @@
    "vuln": 50,
    "cond": {},
    "off": {},
-   "st": "[state]",
-   "tg": 3,
-   "wdAuto": 1
+   "st": {
+    "crit": true,
+    "vuln": true
+   },
+   "wdAuto": 1,
+   "tg": 3
   },
   "df": {
    "diff": 10,
