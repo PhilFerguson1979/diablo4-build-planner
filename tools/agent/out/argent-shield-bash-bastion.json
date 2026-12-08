@@ -27,11 +27,11 @@
  ],
  "dmg": {
   "start": 0,
-  "main": 534719317651,
+  "main": 455616876616.6798,
   "procs": [],
-  "total": 534719317651,
-  "pack": 534719317651,
-  "boss": 389564117643,
+  "total": 455616876616.6798,
+  "pack": 455616876616.6798,
+  "boss": 331934868749.5734,
   "bestSkill": "Shield Bash"
  },
  "def": {
@@ -577,17 +577,17 @@
    "name": "Cathan's Iron Conviction",
    "piece": "Talisman_Charm_Set_Pala_05_01",
    "aff": [
-    "+3 to Juggernaut Skills",
-    "15%[x] Vulnerable Damage"
+    "15%[x] Critical Strike Damage",
+    "+3 to Juggernaut Skills"
    ]
   },
   {
    "kind": "set",
-   "name": "Cathan's Dauntless Faith",
-   "piece": "Talisman_Charm_Set_Pala_02_01",
+   "name": "Cathan's Iron Conviction",
+   "piece": "Talisman_Charm_Set_Pala_05_02",
    "aff": [
-    "15%[x] Critical Strike Damage",
-    "+3 to Juggernaut Skills"
+    "+3 to Juggernaut Skills",
+    "15%[x] Vulnerable Damage"
    ]
   },
   {
@@ -658,7 +658,8 @@
   "reinforcement Aldkin -> Aldkin (Mercenary_CursedChild_Wither)",
   "charms: Cathan's Iron Conviction 5-piece",
   "talisman: Seal of the Diamond Mind (unique swap), Cathan's Iron Conviction 5-piece (2 Horadric) (+Torch), Cathan's Dauntless Faith 2-piece (1 Horadric), Hellfire Torch, The Grandfather, Locran's Talisman, The Furnace (189 layouts tried, 3 Horadric jewelry points)",
-  "glyphs, mercenaries and charms searched"
+  "glyphs, mercenaries and charms searched",
+  "talisman redone with 1 Horadric point (only the Vanquishing ring can be Horadric): talisman: Seal of the Diamond Mind (unique swap), Cathan's Iron Conviction 5-piece (1 Horadric) (+Torch), Hellfire Torch, The Grandfather, Locran's Talisman, The Furnace (183 layouts tried, 1 Horadric jewelry points)"
  ],
  "secs": 1713,
  "st": {
@@ -1032,8 +1033,7 @@
    "seal": "Talisman_Seal_MythicUnique_03",
    "count": {},
    "horadric": {
-    "Talisman_Pala_05": 2,
-    "Talisman_Pala_02": 1
+    "Talisman_Pala_05": 1
    },
    "torch": "Talisman_Pala_05",
    "uniques": [],
@@ -1043,17 +1043,17 @@
      "id": "Talisman_Pala_05",
      "piece": "Talisman_Charm_Set_Pala_05_01",
      "aff": [
-      "Talisman_Charm_SkillRankBonus_Paladin_Category_Juggernaut",
-      "Talisman_Charm_Virtue_Wrath"
+      "Talisman_Charm_Virtue_Bravery",
+      "Talisman_Charm_SkillRankBonus_Paladin_Category_Juggernaut"
      ]
     },
     {
      "t": "set",
-     "id": "Talisman_Pala_02",
-     "piece": "Talisman_Charm_Set_Pala_02_01",
+     "id": "Talisman_Pala_05",
+     "piece": "Talisman_Charm_Set_Pala_05_02",
      "aff": [
-      "Talisman_Charm_Virtue_Bravery",
-      "Talisman_Charm_SkillRankBonus_Paladin_Category_Juggernaut"
+      "Talisman_Charm_SkillRankBonus_Paladin_Category_Juggernaut",
+      "Talisman_Charm_Virtue_Wrath"
      ]
     },
     {
@@ -1509,10 +1509,7 @@
    "vuln": 50,
    "cond": {},
    "off": {},
-   "st": {
-    "crit": true,
-    "vuln": true
-   },
+   "st": "[state]",
    "wdAuto": 1,
    "tg": 3
   },

@@ -1,0 +1,19 @@
+{
+ "key": "paladin-wing-hla-wolves",
+ "name": "Wing Strikes and Holy Light Aura, Ceh wolves",
+ "cls": "Paladin",
+ "base": "Arbiter Wing Strikes",
+ "variant": 1,
+ "main": "Arbiter of Justice",
+ "pay": "WING_STRIKES",
+ "swap": [["Consecration", "Holy Light Aura"]],
+ "also": ["Holy Light Aura"],
+ "oath": "Paladin_Oath_Angel",
+ "allies": 7,
+ "els": ["Holy", "Physical"],
+ "w": 0.5,
+ "horadric": 3,
+ "quick": false,
+ "idea": "Phil's combination: Arbiter form's Wing Strikes as the main damage, kept up by Arbiter of Justice and the Disciple Oath (every Disciple Skill with a cooldown grants 4.5 seconds of Arbiter), with Holy Light Aura's pulses adding damage from you, 6 Ceh wolves and the mercenary. Wing Strikes have no Lucky Hit, so procs come from Holy Light Aura.",
+ "engine": ["Arbiter form", "Aura cast / Aura Potency", "Judgement"]
+}

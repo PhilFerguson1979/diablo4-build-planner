@@ -55,6 +55,7 @@ window.AGENT = (() => {
     S().hotbar = bar;
     for (const id of bar) { const A = S().alloc; const u = C().nodes.find(n => n.power === id && n.kind === 'unlock'); if (u && !(A[u.i] > 0)) LAB.setSkill(id, 1); }
     if (spec.oath) LAB.oath(spec.oath); if (spec.mech) S().mech = Object.assign({}, S().mech, spec.mech);
+    if (spec.allies != null) X.tcState().allies = spec.allies;   // Holy Light carriers besides you: Ceh wolves, the mercenary
     for (const [nm, r, mods] of (spec.extra || [])) LAB.setSkill(pid(nm), r, mods);
     X.invalidate();
     // the main skill's upgrades: every enhancement, then each variant with each pair of upgrades
@@ -70,6 +71,8 @@ window.AGENT = (() => {
     let mods = pickMods(); let PAY = best().k; say('main skill upgrades: ' + mods.join(', '));
     // keep the skill points the base build had
     let over = LAB.points() - pts0; const trim = []; if (over > 0) { const A = S().alloc; const unl = C().nodes.filter(n => n.kind === 'unlock' && n.power !== MAIN && A[n.i] > 1).sort((a, b) => A[b.i] - A[a.i]); for (const n of unl) { while (over > 0 && A[n.i] > 1) { A[n.i]--; over--; trim.push(C().powers[n.power].name); } } X.invalidate(); }
+    // Horadric points come from Horadric jewelry, which is made from Legendaries: a unique amulet or ring can't carry one
+    const horSlots = () => ['amulet', 'ring1', 'ring2'].filter(sl => { const g = S().gear[sl]; const it = g && X.findItem(g.item); return !it || it.kind !== 'unique'; }).length;
     const obj = () => { const r = LAB.line(MAIN, PAY, { tg }); const pr = procs(); return { tot: (r.dps || 0) + pr.t, parts: [] }; };
     const SC = () => { const d = obj().tot, e = LAB.ehp(); return Math.log(Math.max(d, 1)) + w * Math.log(Math.max(e, 1)); };
     const d0 = obj().tot, e0 = LAB.ehp(); let sc0 = {}; try { sc0 = X.buildScore() || {}; } catch (e) { sc0 = {}; } const crOf = () => { const T3 = X.tcState(); T3.skill = MAIN; T3.pay = PAY; try { const R = X.theory(); return R && R.crush; } catch (e) { return null; } }; const lad0 = ladder(d0, sc0.boss || d0, crOf()); say('starting point holds Pit ' + lad0.hold);
@@ -87,7 +90,7 @@ window.AGENT = (() => {
     S().paragon = bestPara; if (S().paragon) S().paragon.glyphLv = Object.assign({}, S().paragon.glyphLv || {}, keepLv); X.invalidate(); say('paragon boards from ' + paraFrom);
     mods = pickMods(); PAY = best().k; if (!spec.quick) { LAB.optimize(obj, { w, passes: 1, lock, ban }); say('gear searched again with the new boards'); }
     const els = spec.els || ['Physical', C().powers[MAIN].dmg || 'Physical'];
-    const xlog = [].concat(LX.glyphs(obj, w), LX.mercs(obj, w)); window.charmFill(obj, w, els); if (!spec.quick) { xlog.push(...LX.charms(obj, w, els)); xlog.push(...LX.charmCombos(obj, w, { hor: spec.horadric != null ? +spec.horadric : 0 })); } log.push(...xlog); say('glyphs, mercenaries and charms searched');
+    const xlog = [].concat(LX.glyphs(obj, w), LX.mercs(obj, w)); window.charmFill(obj, w, els); if (!spec.quick) { xlog.push(...LX.charms(obj, w, els)); xlog.push(...LX.charmCombos(obj, w, { hor: Math.min(spec.horadric != null ? +spec.horadric : 0, horSlots()) })); } log.push(...xlog); say('glyphs, mercenaries and charms searched');
     PAY = best().k; X.invalidate();
     const E2 = E; return report(spec, { lad0, sc0, E: E2, MAIN, PAY, mods, trim, pts0, d0, e0, obj, procs, best, log, baseName, paraFrom, t0, tg });
   }

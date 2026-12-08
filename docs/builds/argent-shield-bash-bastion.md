@@ -1,6 +1,6 @@
 # Argent Veil, Shield Bash with Bastion (Paladin)
 
-*Made by the build agent on 2026-12-06. Everything below comes from the planner's maths and has not been checked in game.*
+*Made by the build agent on 2026-12-08. Everything below comes from the planner's maths and has not been checked in game.*
 
 ## The idea
 
@@ -8,8 +8,8 @@ Argent Veil makes Arbiter's Evade cast Shield Bash every 2 meters. Every Shield 
 
 ## Numbers
 
-- **Damage against elites:** 534.72 billion a second
-- **Build score:** 534.72 billion on packs, 389.56 billion on bosses
+- **Damage against elites:** 455.62 billion a second
+- **Build score:** 455.62 billion on packs, 331.93 billion on bosses
 - **Effective Life:** 1.0 million (Life 18,789, Armor 43,739, Block 30%)
 - **Pit check:** kills an elite before it dies up to Pit 110; the starting build managed below 60 by the same test. The planner's Pit model is harsher than the game, so use it to compare builds, not as a promise.
 - **Started from:** Arbiter Wing Strikes: build score 4.1 million on packs, 4.1 million on bosses, 151,801 Effective Life
@@ -103,8 +103,8 @@ Best next defensive affixes: Damage Reduction (+17.6% Effective Life), Maximum L
 ## Charms
 
 - **Seal:** Seal of the Diamond Mind
+- Set: Cathan's Iron Conviction (15%[x] Critical Strike Damage; +3 to Juggernaut Skills)
 - Set: Cathan's Iron Conviction (+3 to Juggernaut Skills; 15%[x] Vulnerable Damage)
-- Set: Cathan's Dauntless Faith (15%[x] Critical Strike Damage; +3 to Juggernaut Skills)
 - Unique: Hellfire Torch
 - Unique: The Grandfather
 - Unique: Locran's Talisman
@@ -129,4 +129,5 @@ Best next defensive affixes: Damage Reduction (+17.6% Effective Life), Maximum L
 - charms: Cathan's Iron Conviction 5-piece
 - talisman: Seal of the Diamond Mind (unique swap), Cathan's Iron Conviction 5-piece (2 Horadric) (+Torch), Cathan's Dauntless Faith 2-piece (1 Horadric), Hellfire Torch, The Grandfather, Locran's Talisman, The Furnace (189 layouts tried, 3 Horadric jewelry points)
 - glyphs, mercenaries and charms searched
+- talisman redone with 1 Horadric point (only the Vanquishing ring can be Horadric): talisman: Seal of the Diamond Mind (unique swap), Cathan's Iron Conviction 5-piece (1 Horadric) (+Torch), Hellfire Torch, The Grandfather, Locran's Talisman, The Furnace (183 layouts tried, 1 Horadric jewelry points)
 - took 1713 seconds
